@@ -1,6 +1,9 @@
+Status: #fim 
+Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]]
 
-
-
+---
+# Tier List Builds
+Note que grande parte das builds eu não sou o criador! Mas dentro delas deve redirecionar para um criador de confiança..
 
 ### Tier SS
 

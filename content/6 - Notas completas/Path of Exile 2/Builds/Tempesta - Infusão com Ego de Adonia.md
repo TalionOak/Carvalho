@@ -8,7 +8,7 @@ Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]], [[Feiticeira]], [[Tempest
 | ---------- | ----------- | ----- | ----------- | --------------- |
 | Feiticeira | Tempesta    | ⭐⭐⭐   | ⭐⭐⭐⭐⭐       | NÃO             |
 # Build atualizada ao vivo abaixo
-[![[poe.ninja.png\|100]]](https://poe.ninja/poe2/profile/TalionOak-5124)!
+[![[Path of Building.png\|100]]](pob2://pobbin/N29c9agSgW7A)[![[poe.ninja.png\|100]]](https://poe.ninja/poe2/profile/TalionOak-5124)[![[Screenshot_1.png|150]]](https://pobb.in/N29c9agSgW7A)
 *<span style="color:rgb(255, 192, 0)">Clique na foto para acessar o site com a build!</span>
 # Seguir a build
 - [Level 1~15](https://pathofexile2.com/br/build/WOEooiE)
@@ -16,17 +16,12 @@ Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]], [[Feiticeira]], [[Tempest
 - [Level 22 ~ Ascenção](https://pathofexile2.com/br/build/lEv33I1)
 - [Level 23~38](https://pathofexile2.com/br/build/prdMXIQ)
 - [Level 39~65](https://pathofexile2.com/br/build/xEXN8F6)
-
-[PoBin](https://pobb.in/N29c9agSgW7A)
 ## Outras versões 0.5
 - Nível 65 - Barata - [Maxroll](https://maxroll.gg/poe2/pob/ebl1m20t) - [PobIn](https://pobb.in/t-7jJ8srC-ze) - [PoENinja](https://poe.ninja/poe2/pob/2627a) - [PoE2DB](https://poe2db.tw/pob/B89ehoiXw6)
 - Nível 90 - Mediana - ![[Orbe Divino.png|20]]50 Orbe Divinos - [Maxroll](https://maxroll.gg/poe2/pob/9kk0a60x) - [PobIn](https://pobb.in/Wz4ZhMZWC4I6) - [PoENinja](https://poe.ninja/poe2/pob/26276) - [PoE2DB](https://poe2db.tw/pob/MhVObSBVjT)
 - Nível 100 - Final - ![[Orbe Divino.png|20]]+1000 Orbe Divino  [Maxroll](https://maxroll.gg/poe2/pob/aml1l70t) - [PobIn](https://pobb.in/0iRg9izchzwp) - [PoENinja](https://poe.ninja/poe2/pob/26273) - [PoE2DB](https://poe2db.tw/pob/XkwBMBRrI9)
 
 # Requisitos
-Estar nível 65! Upar de Spark é muito difícil, e cometa só aparece no interlúdio..
-- Recomendo fazer a campanha com a [[Discípula de Varashta - Kelari e Ruzhan]], depois trocar para a **Tempesta**.
-Usar o combo do Ego de Adonia a cada 1 ~ 3 minuto.. *<- isso pode ser bem chato..*
 
 # Conjunto de Armas
 
@@ -42,7 +37,6 @@ Depois trocar para o 2º conjunto de armas e consumir as cargas de poder com o !
 ## ![[Cargas de Poder.png|30]]<span style="color:rgb(255, 0, 0)">ATENÇÃO!</span>
 <span style="color:rgb(255, 0, 0)">Se estiver gerando carga de poder com a Varinha na mão, você errou no conjunto de armas!</span>
 Você só deve ter ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240)">Carga de poder</span> para ativar o *buff* ![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/pt/Adonias_Ego) da varinha, se você continuar com  ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240)">Carga de poder</span> e o buff ativo simultaneamente, você vai ficar com resistências elementais negativas e vai morrer muito mais nos mapas!! Após ativar o ![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/pt/Adonias_Ego), você não deve ter ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240)">Cargas de Poder</span>!
-
 # Rotação do combo
 
 ![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/pt/Adonias_Ego) :
@@ -50,9 +44,9 @@ Você só deve ter ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240
 2. Coleta as Infusões;
 3. ![[Tempestade de Fogo.png|20]][<span style="color:rgb(255, 192, 0)">Tempestade de Fogo </span>](https://poe2db.tw/pt/Firestorm);
 4. Se você não ganhar 7 Cargas de Poder;
-5.  ![[Tempestade de Fogo.png|20]][<span style="color:rgb(255, 192, 0)">Tempestade de Fogo </span>](https://poe2db.tw/pt/Firestorm) de novo. ![[Reminiscência da Tempestade.png|20]][<span style="color:rgb(255, 192, 0)">Reminiscência da Tempestade</span>](https://poe2db.tw/pt/Storms_Recollection) vai ativar te dando infusões extra;
-6. Usa ![[Centelha.png|20]][<span style="color:rgb(255, 192, 0)">Centelha</span>](https://poe2db.tw/pt/Spark) para trocar o Conjunto de Armas
-7. ![[Pináculo do Poder.png|20]]<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>
+	1.  ![[Tempestade de Fogo.png|20]][<span style="color:rgb(255, 192, 0)">Tempestade de Fogo </span>](https://poe2db.tw/pt/Firestorm) de novo. ![[Reminiscência da Tempestade.png|20]][<span style="color:rgb(255, 192, 0)">Reminiscência da Tempestade</span>](https://poe2db.tw/pt/Storms_Recollection) vai ativar te dando infusões extra;
+5. Usa ![[Centelha.png|20]][<span style="color:rgb(255, 192, 0)">Centelha</span>](https://poe2db.tw/pt/Spark) para trocar o Conjunto de Armas
+6. ![[Pináculo do Poder.png|20]]<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>
 - Esse *buff* deve durar 1~3 minutos, e você precisa fazer ele constantemente nos mapas, ou ao entrar em uma região nova..
 ## No mapa
 1. ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/pt/Frost_Bomb);
@@ -86,28 +80,14 @@ Como esses pontos não aparece direito nos outros sites de *Builds*, deixei uma 
 
 De preferencia, tente pegar uma que possibilita alocar pontos próximo ao Conduíte.
 
-- [Compre clicando aqui](https://br.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/4kw9ewks9).
-![[{9AAA0F3C-C94B-4E35-9B7F-001365528971}.png|574]]
-
-# Joias raras
-
-- [Comprar](https://br.pathofexile.com/trade2/search/poe2/Forbidden%20Rites/H4sIAAAAAAAACoWQ3UrEMBBG3-W7DpKfadPmVWRZYjsrkdiWJlWXkneXuCguWJy7Yc7wzZwdKfu8Jbgd85LDPMEh8bCt_ikyiviaJ7jHHfm6MBz8NELgEmLm9TYIIxz4Y4lhCPmhLpx1b4mUVdSjiD8Jo0hJK2XXHBHKSKOpk5oOCSLTSC2tQTlV5p-rms6SUa09jLTG9rJrdYtyEt8PD_M2ZQi8-bhxFfUaJjhVKvITeNNz_tWPIVWHI9zFx8R37OAzP8_r9U77C79zRKn1CXk1d8GXAQAA)
-Só use essa joia se estiver com a luva única [Virtuosidade de Maligaro](https://poe2db.tw/pt/Maligaros_Virtuosity)
-
-![[{23DB2429-BABF-43AD-872F-EB9487F7FE92}.png|527]]
-
-
-### Joias para a versão de crítico
-- [Comprar](https://br.pathofexile.com/trade2/search/poe2/Forbidden%20Rites/H4sIAAAAAAAACp2R2WrDMBBF_-U-iyKvcvUbfSwhTOxxUVFsIclNgtC_F3fDgZaC32Y7c4e5CSFSXAJ0wuyimSdoBO4XTyfLyALx5hgaTzQaTxAf8wH6OX13aBogMBob2X82zAANvjprehMfVuBYFXUhlZRdA4E3sgtDpywwmLAKDdAj2cBZ_EqXtWrKslCN2kOrSj3Kri3bXdKqVkVbN7vubjpVV0Wr_oEP-bB5YEL0NPBxU9iEzpt-XYOzmaClwJmu0NNirfgxcM2yQD9bSy7wnbfRL4ycv4z9Q6SnyC-zv92Rr3xhu6I5vwMjvmpONgIAAA)
-
+![[{9AAA0F3C-C94B-4E35-9B7F-001365528971}.png|352]]
 # Como *Craftar* os itens da build
 
 [[Craftings|Veja todos os Crafts clicando aqui]]
-
 # Perguntas Frequentes
-## Por que está caindo pouco cometas?
+#### Por que está caindo pouco cometas?
 
-A build funciona envolta de <span style="color:rgb(0, 176, 80)">afeções elementais</span>(Raio, Fogo e Gelo), se você fizer mapas que deixa os inimigos mais resistente a afecções, naturalmente deve cair menos cometas... tente filtrar esses mapas.
+A build funciona envolta de <span style="color:rgb(0, 176, 80)">afecções elementais</span> (Raio, Fogo e Gelo), se você fizer mapas que deixa os inimigos mais resistente a afecções, naturalmente deve cair menos cometas... tente filtrar esses mapas.
 
 - Em português
 ```

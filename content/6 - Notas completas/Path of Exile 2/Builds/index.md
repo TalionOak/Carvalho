@@ -4,13 +4,8 @@ Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]]
 ---
 
 # Meus guias
-## Versão 0.4 Early Access
 
-| Nome                              | Classe    | Custo | Dificuldade | Começo de Liga? |
-| --------------------------------- | --------- | ----- | ----------- | --------------- |
-| [[Oraculo Lobo - Ataque Lunar e Retalhar]]             | Druida    | ⭐⭐    | ⭐⭐          | SIM             |
-| [[Atiradora - Tiros Explosivos com Granadas]] | Atiradora | ⭐⭐    | ⭐⭐⭐         | SIM             |
-| [[Oraculo Wyvern - Sopro de Chamas e Rasgar]]        | Druida    | ⭐⭐    | ⭐⭐⭐         | NÃO             |
+# [[Tier List Builds]]
 
 ## Versão 0.5 Early Access 
 
@@ -19,10 +14,14 @@ Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]]
 | [[Discípula de Varashta - Kelari e Ruzhan]] | Feiticeira | ⭐⭐⭐   | ⭐           | SIM             |
 | [[Oráculo - Totem de Pilares Funestos]]     | Druida     | ⭐⭐    | ⭐⭐⭐         | SIM             |
 | [[Tempesta - Infusão com Ego de Adonia]]    | Feiticeira | ⭐⭐⭐⭐  | ⭐⭐⭐⭐⭐       | NÃO             |
+## Versão 0.4 Early Access
 
-# Outros
-[[Builds meta League Starter para se fazer no começo da 0.5 do Path of Exile 2]]
+| Nome                                                                                            | Classe    | Custo | Dificuldade | Começo de Liga? |
+| ----------------------------------------------------------------------------------------------- | --------- | ----- | ----------- | --------------- |
+| [Oraculo Lobo - Ataque Lunar e Retalhar](https://www.youtube.com/watch?v=_sBF34WW874)           | Druida    | ⭐⭐    | ⭐⭐          | SIM             |
+| [Atiradora - Tiros Explosivos com Granadas](https://www.youtube.com/watch?v=azPTLhbK0FU&t=141s) | Atiradora | ⭐⭐    | ⭐⭐⭐         | SIM             |
+| [[Oraculo Wyvern - Sopro de Chamas e Rasgar]]                                                   | Druida    | ⭐⭐    | ⭐⭐⭐         | NÃO             |
 
 # Builds da Galera do Discord
 
-[[SRS Gemling Legionnaire]]
+- [SRS Gemling Legionnaire](https://www.youtube.com/watch?v=gcDPD4DxKDM)

@@ -1,6 +1,6 @@
-Essa build geralmente é feita com a caçadora, mas existes variante com o Mercenário Gemante e com a Lich Abissal.
-
 ![[Pasted image 20260829194418.png|80]]![[Pasted image 20260829194429.png|80]]
+
+Essa build geralmente é feita com a caçadora, mas existes variante com o Mercenário Gemante e com a Lich Abissal.
 
 Pros -
 <span style="color:rgb(0, 176, 80)">Limpa 2 tela de monstros<br>Dopamina de Tufões<br>Mobilidade insana<br>Já funciona no nível 1</span>

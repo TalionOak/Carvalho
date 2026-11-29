@@ -3,8 +3,8 @@ Tags: [[Path of Exile 2]], [[Mecânicas do Atlas]], [[Abismo]]
 
 ---
 # Receptáculo de Kulemak
-![[Pasted image 20261031225607.png|200]]
-![[Pasted image 20261031225528.png|203]]
+![[Pasted image 20261031225607.png|193]]
+![[Pasted image 20261031225528.png|187]]
 # Recompensa pela eliminação
 
 | Icone                                                                                                                    | Nome                                                                                 | Chance |
