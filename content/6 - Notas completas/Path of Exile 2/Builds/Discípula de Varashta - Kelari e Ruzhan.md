@@ -60,21 +60,6 @@ Instilação bem cara, mas que faz você ter o bônus dos arconte dos mortos viv
 
 ![[{1328E1D4-D59A-46B6-8E68-259323B72672}.png]]
 
-# Regex para usar nos vendedores
-
-**Ato 1 ao ato 2**
-```
-"resistência|ge.* l|dan.*gico|quant.* r|vel.* mov"
-```
-
-**Ato 3+**
-```
-"es.* energia|ge.* l|quant.* r" "!armad" "!eva"
-```
-
->[!help]- Onde usar o Regex?
-> ![[Pasted image 20260528121546.png|500]]
-
 # Filtro de Itens
 
 Clique em Seguir o filtro aqui: https://www.pathofexile.com/account/view-profile/TalionOak-5124/item-filters

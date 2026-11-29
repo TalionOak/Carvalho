@@ -7,25 +7,25 @@ Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]], [[Feiticeira]], [[Tempest
 | Classe     | Ascendencia | Custo | Dificuldade | Começo de Liga? |
 | ---------- | ----------- | ----- | ----------- | --------------- |
 | Feiticeira | Tempesta    | ⭐⭐⭐   | ⭐⭐⭐⭐⭐       | NÃO             |
-
 # Build atualizada ao vivo abaixo
-[![[poe.ninja.png\|100]]](https://poe.ninja/poe2/profile/TalionOak-5124) ![[Mobali.png|100]]
+[![[poe.ninja.png\|100]]](https://poe.ninja/poe2/profile/TalionOak-5124)!
 *<span style="color:rgb(255, 192, 0)">Clique na foto para acessar o site com a build!</span>
-*Sem guia no mobalytics por enquanto..*
-
 # Seguir a build
 - [Level 1~15](https://pathofexile2.com/br/build/WOEooiE)
+- [Level 16~21](https://pathofexile2.com/br/build/zOpvdsz)
+- [Level 22 ~ Ascenção](https://pathofexile2.com/br/build/lEv33I1)
+- [Level 23~38](https://pathofexile2.com/br/build/prdMXIQ)
+- [Level 39~65](https://pathofexile2.com/br/build/xEXN8F6)
 
-## Outras versões
+[PoBin](https://pobb.in/N29c9agSgW7A)
+## Outras versões 0.5
 - Nível 65 - Barata - [Maxroll](https://maxroll.gg/poe2/pob/ebl1m20t) - [PobIn](https://pobb.in/t-7jJ8srC-ze) - [PoENinja](https://poe.ninja/poe2/pob/2627a) - [PoE2DB](https://poe2db.tw/pob/B89ehoiXw6)
 - Nível 90 - Mediana - ![[Orbe Divino.png|20]]50 Orbe Divinos - [Maxroll](https://maxroll.gg/poe2/pob/9kk0a60x) - [PobIn](https://pobb.in/Wz4ZhMZWC4I6) - [PoENinja](https://poe.ninja/poe2/pob/26276) - [PoE2DB](https://poe2db.tw/pob/MhVObSBVjT)
 - Nível 100 - Final - ![[Orbe Divino.png|20]]+1000 Orbe Divino  [Maxroll](https://maxroll.gg/poe2/pob/aml1l70t) - [PobIn](https://pobb.in/0iRg9izchzwp) - [PoENinja](https://poe.ninja/poe2/pob/26273) - [PoE2DB](https://poe2db.tw/pob/XkwBMBRrI9)
 
 # Requisitos
-
 Estar nível 65! Upar de Spark é muito difícil, e cometa só aparece no interlúdio..
 - Recomendo fazer a campanha com a [[Discípula de Varashta - Kelari e Ruzhan]], depois trocar para a **Tempesta**.
-
 Usar o combo do Ego de Adonia a cada 1 ~ 3 minuto.. *<- isso pode ser bem chato..*
 
 # Conjunto de Armas
@@ -53,15 +53,12 @@ Você só deve ter ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240
 5.  ![[Tempestade de Fogo.png|20]][<span style="color:rgb(255, 192, 0)">Tempestade de Fogo </span>](https://poe2db.tw/pt/Firestorm) de novo. ![[Reminiscência da Tempestade.png|20]][<span style="color:rgb(255, 192, 0)">Reminiscência da Tempestade</span>](https://poe2db.tw/pt/Storms_Recollection) vai ativar te dando infusões extra;
 6. Usa ![[Centelha.png|20]][<span style="color:rgb(255, 192, 0)">Centelha</span>](https://poe2db.tw/pt/Spark) para trocar o Conjunto de Armas
 7. ![[Pináculo do Poder.png|20]]<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>
-- Esse *buff* deve durar 1~3 minutos, e você precisa fazer ele constantemente nos mapas, ou ao entrar em uma região nova.. 
-
+- Esse *buff* deve durar 1~3 minutos, e você precisa fazer ele constantemente nos mapas, ou ao entrar em uma região nova..
 ## No mapa
-
 1. ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/pt/Frost_Bomb);
 2. ![[Tormenta de Mana.png|20]][<span style="color:rgb(255, 192, 0)">Tormenta de Mana </span>](https://poe2db.tw/pt/Mana_Tempest);
 3. ![[Centelha.png|20]][<span style="color:rgb(255, 192, 0)">Centelha</span>](https://poe2db.tw/pt/Spark);
-- Se você tiver bastante infusões no momento, pode já resetar o ![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/pt/Adonias_Ego).
-
+- Se você tiver bastante infusões no momento, pode já resetar o ![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/pt/Adonias_Ego)
 ## No chefe
 1. ![[Signo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Signo do Poder</span>](https://poe2db.tw/pt/Chiming_Staff);
 2. ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/pt/Frost_Bomb) x2;
