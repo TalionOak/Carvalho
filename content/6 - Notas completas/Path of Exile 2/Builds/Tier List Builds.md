@@ -7,6 +7,7 @@ Note que grande parte das builds eu não sou o criador! Mas dentro delas deve re
 
 ### Tier SS
 
+
 - [[Corte Giratório com Tufão]] 
 ![[Pasted image 20260829194418.png|80]]![[Pasted image 20260829194429.png|80]] 
  

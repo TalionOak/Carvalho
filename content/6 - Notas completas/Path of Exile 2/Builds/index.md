@@ -7,6 +7,11 @@ Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]]
 
 # [[Tier List Builds]]
 
+## Versão 1.0 Full Release
+
+| Nome                                     | Classe     | Custo | Dificuldade | Começo de Liga? |
+| ---------------------------------------- | ---------- | ----- | ----------- | --------------- |
+| [[Tempesta - Infusão com Ego de Adonia]] | Feiticeira | ⭐⭐⭐⭐  | ⭐⭐⭐⭐⭐       | NÃO             |
 ## Versão 0.5 Early Access 
 
 | Nome                                        | Classe     | Custo | Dificuldade | Começo de Liga? |
