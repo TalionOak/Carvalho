@@ -94,4 +94,3 @@
 - Armadura Despedaçada +5% de dano
 - Extrair Empalar de um alvo Envenenado agora causa uma explosão
 - Atrofia funciona para dano de veneno e caos e tem +45% de dano aumentado
-

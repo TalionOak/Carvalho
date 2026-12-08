@@ -46,3 +46,4 @@
 - Empalar possui um limite padrão de 20 acúmulos
 - Arconte da morte-viva só funciona em lacaios morto-vivo
 - Arconte da morte-viva recebeu nerfs no tempo de recarga em 100%
+
