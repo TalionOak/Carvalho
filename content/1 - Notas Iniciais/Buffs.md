@@ -73,10 +73,25 @@
 - [<span style="color:rgb(255, 255, 0)">Treefingers</span>](https://poe2db.tw/us/Treefingers).
 - [Venopuncture](https://poe2db.tw/us/Venopuncture).
 
+# Campanha
+- Mais experiencia
+# Dano
+- Nova mecânica a várias habilidades do Caos: Decadência. 
+	- Decadência é um efeito negativo aplicado por certas habilidades do Caos, como Contágio, Drenagem de Essência e Ritual Profano, que pode ser removido por habilidades que interagem com Decadência, como Extração de Alma.
+- Golpes Iniciais. 
+	- Um Golpe é considerado um Golpe Inicial se o inimigo atingido estiver com uma porcentagem de vida acima de um certo limite (antes do dano do Golpe ser aplicado). Para Inimigos Normais, esse limite é de 65% ou mais, para Inimigos Mágicos é de 80%, para Inimigos Raros é de 90% e para Inimigos Únicos é de 95%.
+- Agora é possível consumir os efeitos Congelar e Imobilizar em inimigos várias vezes antes que a imobilização seja removida. 
+	- Por padrão, inimigos Normais e Mágicos podem ter seus efeitos Congelar ou Imobilizar consumidos uma única vez, inimigos Raros podem ter seus efeitos Congelar ou Imobilizar consumidos duas vezes e monstros Únicos três vezes.
+- O efeito do veneno agora tem uma duração base de 4 segundos
+- Introduzido o Veneno Necrótico
+- Sangramento mais forte
+- Sangramento +3 s
+- Surto Arcano +4 s
+- Incêndio +1s
+- Exposição +10% de dano
+- +3 espaços para patuas
+- Armaduras totalmente destruídas +5% dano
+- Armadura Despedaçada +5% de dano
+- Extrair Empalar de um alvo Envenenado agora causa uma explosão
+- Atrofia funciona para dano de veneno e caos e tem +45% de dano aumentado
 
-
-
-
-
-
-ver frost fire 

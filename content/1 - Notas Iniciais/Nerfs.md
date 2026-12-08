@@ -1,5 +1,6 @@
 # Itens unicos
 
+- [<span style="color:rgb(255, 0, 0)">Rite of Passage</span>](https://poe2db.tw/us/Rite_of_Passage)
 - [Aerisvane's Wings](https://poe2db.tw/us/Aerisvanes_Wings).
 - [<span style="color:rgb(255, 0, 0)">Alpha's Howl</span>](https://poe2db.tw/us/Alphas_Howl).
 - [Beetlebite](https://poe2db.tw/us/Beetlebite).
@@ -37,3 +38,11 @@
 - [The Unborn Lich](https://poe2db.tw/us/The_Unborn_Lich)
 - [Twisted Empyrean](https://poe2db.tw/us/Twisted_Empyrean).
 
+# Dano
+- Nuvens de Gás agora sempre infligem um único Veneno Necrótico que permanece no alvo enquanto ele estiver dentro da nuvem. 
+	- Elas não infligem mais venenos repetidamente enquanto os alvos permanecem na nuvem. Um alvo não pode ser afetado por múltiplos venenos de Nuvens de Gás ao mesmo tempo.
+- Volatilidade Removido
+- Fraqueza Crítica
+- Empalar possui um limite padrão de 20 acúmulos
+- Arconte da morte-viva só funciona em lacaios morto-vivo
+- Arconte da morte-viva recebeu nerfs no tempo de recarga em 100%

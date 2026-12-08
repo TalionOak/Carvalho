@@ -2,7 +2,11 @@
 	"nodes":[
 		{"id":"344c046d38a67db7","type":"file","file":"1 - Notas Iniciais/Nerfs.md","x":520,"y":-207,"width":680,"height":1127},
 		{"id":"eecf37b0c6264057","type":"file","file":"1 - Notas Iniciais/Buffs.md","x":1240,"y":-207,"width":595,"height":1127},
-		{"id":"f1027f7b92474e7f","type":"file","file":"1 - Notas Iniciais/Novidades.md","x":-160,"y":-207,"width":637,"height":1127}
+		{"id":"f1027f7b92474e7f","type":"file","file":"1 - Notas Iniciais/Novidades.md","x":-160,"y":-207,"width":637,"height":1127},
+		{"id":"eea4ea63128f8782","x":960,"y":-480,"width":481,"height":140,"type":"text","text":"- Vermelho: Pode ser muito usado/Foi muito nerfado\n- Amarelho: Pode estar muito roubado! Ficar de olho\n- Verde: Pode estar caro na 1.0! Ficar de olho"}
 	],
-	"edges":[]
+	"edges":[
+		{"id":"a5341ccc18aac289","fromNode":"eea4ea63128f8782","fromSide":"bottom","toNode":"344c046d38a67db7","toSide":"top"},
+		{"id":"443efa693100ffdc","fromNode":"eea4ea63128f8782","fromSide":"bottom","toNode":"eecf37b0c6264057","toSide":"top"}
+	]
 }
