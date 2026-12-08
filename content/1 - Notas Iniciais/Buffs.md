@@ -64,8 +64,19 @@
 - [Meginord's Girdle](https://poe2db.tw/us/Meginords_Girdle).
 - [Midnight Braid](https://poe2db.tw/us/Midnight_Braid).
 - [Myris Uxor](https://poe2db.tw/us/Myris_Uxor).
+- [Revered Resin](https://poe2db.tw/us/Revered_Resin).
+- [The Knight-errant](https://poe2db.tw/us/The_Knight-errant).
+- [<span style="color:rgb(0, 176, 80)">Ryslatha's Coil</span>](https://poe2db.tw/us/Ryslathas_Coil).
+- [The Auspex](https://poe2db.tw/us/The_Auspex).
+- [The Belly of the Beast](https://poe2db.tw/Belly_of_the_Beast).
+- [The Sentry](https://poe2db.tw/us/The_Sentry).
+- [<span style="color:rgb(255, 255, 0)">Treefingers</span>](https://poe2db.tw/us/Treefingers).
+- [Venopuncture](https://poe2db.tw/us/Venopuncture).
 
 
 
 
-ver frost fire
+
+
+
+ver frost fire 

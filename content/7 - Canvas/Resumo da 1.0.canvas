@@ -1,8 +1,8 @@
 {
 	"nodes":[
-		{"id":"eecf37b0c6264057","x":-195,"y":-207,"width":595,"height":767,"type":"file","file":"1 - Notas Iniciais/Buffs.md"},
-		{"id":"f1027f7b92474e7f","x":-195,"y":680,"width":557,"height":799,"type":"file","file":"1 - Notas Iniciais/Novidades.md"},
-		{"id":"344c046d38a67db7","x":520,"y":-207,"width":520,"height":767,"type":"file","file":"1 - Notas Iniciais/Nerfs.md"}
+		{"id":"344c046d38a67db7","type":"file","file":"1 - Notas Iniciais/Nerfs.md","x":520,"y":-207,"width":680,"height":1127},
+		{"id":"eecf37b0c6264057","type":"file","file":"1 - Notas Iniciais/Buffs.md","x":1240,"y":-207,"width":595,"height":1127},
+		{"id":"f1027f7b92474e7f","type":"file","file":"1 - Notas Iniciais/Novidades.md","x":-160,"y":-207,"width":637,"height":1127}
 	],
 	"edges":[]
 }
