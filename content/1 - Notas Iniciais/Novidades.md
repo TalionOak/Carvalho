@@ -1,0 +1,85 @@
+- Atos 5 e 6
+	- 24 áreas distintas para explorar nos Atos 5 e 6 combinados.
+	- 18 novos chefes únicos e mais de 20 novos encontros raros com campeões.
+	- Os interlúdios foram removidos. O conteúdo dos interlúdios foi movido para outras partes do jogo.
+- Suporte para macOS
+- Suporte ao idioma turco em Path of Exile 2
+- Nova Classe: O Duelista
+	- Nova Ascensão: O Cavaleiro
+- Nova Ascensão: O Mestre de Armas
+- Nova Classe: A Sombra
+	- Nova Ascensão: O Assassino
+- Nova Ascensão: O Infiltrador
+- Nova habilidade de maça: Forja Fundida.
+- Nova habilidade de lança: Fúria Sanguinária.
+- Nova Habilidade Persistente da Feiticeira: Espíritos de Solerai
+- Nova Habilidade Oculta: Extração de Alma.
+
+# Novos itens unicos
+
+-  Abyssus.
+-  Aegis Aurora.
+-  Agnar.
+-  Ancestral Commander.
+-  Ashcaller.
+-  Belmund's Bandolier.
+-  Belmund's Bane.
+-  Blue Tongue.
+-  Bonemeld.
+-  Conqueror's Demand.
+-  Cradle of Blood.
+-  Daresso's Defiance.
+-  Dead Ringer.
+-  Death's Hand.
+-  Domhan's Despair.
+-  Dreadroar.
+-  Duskblight.
+-  Edge of Confluence.
+-  Elysium.
+-  Ervig's Ruin.
+-  Feast of Entropy.
+-  Fellflight.
+-  Fidelio.
+-  Gatecrasher.
+-  Greentusk.
+-  Hand of the Lords.
+-  Hand of Weeping Black.
+-  Hiltless.
+-  Hinekora's Will.
+-  Iter Exilium.
+-  Kaom's Roots.
+-  Keepers' Oblation.
+-  Makoto.
+-  Nighthowl.
+-  Nightwalker.
+-  Oro's Sacrifice.
+-  Penance.
+-  Reach of Night.
+-  Redbeak.
+-  Reins of the Lord.
+-  Requiem.
+-  Riptide.
+-  Rod of Enervation.
+-  Screamcatcher.
+-  Seven-League Step.
+-  Shattered Moon.
+-  Shiversting.
+-  Siegebreaker.
+-  Solerai's Radiance.
+-  Sorrowshroud.
+-  Spinehail.
+-  Stalwart Ode.
+-  The Celestial Brace.
+-  The Flame of Hope.
+-  The Hallowed Monarch.
+-  The Honoured Dead.
+-  The Leviathan.
+-  The River.
+-  The Sands of Time.
+-  The Thaumic Draw.
+-  The Wanderer.
+-  The Watcher in the Dark.
+-  Torchoak Step.
+-  Windripper.
+-  Winter's Bite.
+-  Zalatl's Ire.

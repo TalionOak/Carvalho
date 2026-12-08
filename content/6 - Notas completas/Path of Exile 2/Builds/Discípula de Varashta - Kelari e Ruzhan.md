@@ -15,7 +15,7 @@ Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]], [[Feiticeira]], [[Lacaios
 Maxroll e mobalytics não é atualizado ao vivo!
 # .Build
 
-![[Discípula de Varashta - Kelari e Ruzhan.zip|Clique aqui para baixar]]
+
 
 > [!help]- Onde usar o .Build?
 > <span style="color:rgb(223, 99, 17)">Baixe o arquivo .Build,</span> abra as configurações do jogo e vá em '**Jogo**'. Clique na pasta para abrir o **Filtro de Itens**.

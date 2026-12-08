@@ -11,11 +11,13 @@ Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]], [[Feiticeira]], [[Tempest
 [![[Path of Building.png\|100]]](pob2://pobbin/N29c9agSgW7A)[![[poe.ninja.png\|100]]](https://poe.ninja/poe2/profile/TalionOak-5124)[![[Screenshot_1.png|150]]](https://pobb.in/N29c9agSgW7A)
 *<span style="color:rgb(255, 192, 0)">Clique na foto para acessar o site com a build!</span>
 # Seguir a build
+
 - [Level 1~15](https://pathofexile2.com/br/build/WOEooiE)
 - [Level 16~21](https://pathofexile2.com/br/build/zOpvdsz)
 - [Level 22 ~ Ascenção](https://pathofexile2.com/br/build/lEv33I1)
 - [Level 23~38](https://pathofexile2.com/br/build/prdMXIQ)
 - [Level 39~65](https://pathofexile2.com/br/build/xEXN8F6)
+
 ## Outras versões 0.5
 - Nível 65 - Barata - [Maxroll](https://maxroll.gg/poe2/pob/ebl1m20t) - [PobIn](https://pobb.in/t-7jJ8srC-ze) - [PoENinja](https://poe.ninja/poe2/pob/2627a) - [PoE2DB](https://poe2db.tw/pob/B89ehoiXw6)
 - Nível 90 - Mediana - ![[Orbe Divino.png|20]]50 Orbe Divinos - [Maxroll](https://maxroll.gg/poe2/pob/9kk0a60x) - [PobIn](https://pobb.in/Wz4ZhMZWC4I6) - [PoENinja](https://poe.ninja/poe2/pob/26276) - [PoE2DB](https://poe2db.tw/pob/MhVObSBVjT)
@@ -63,8 +65,9 @@ Você só deve ter ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240
 
 # Itens únicos interessantes
 
-| ![[Sine Aequo.png\|100]] | [Sine Aequo](https://br.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/MdbVjkDGFJ)<br><br>Luva que faz congelar os inimigos mais rápido (Cai mais cometa) e aumenta o dano contra inimigos congelados.. <br><br>Perfeita como uma evolução da [Virtuosidade de Maligaro](https://poe2db.tw/pt/Maligaros_Virtuosity). Após *craftar* as joias.<br><br>Inclusive você pode ficar com essa luva, e colocar uma [Epifania de Cadigan](https://poe2db.tw/pt/Cadigans_Epiphany). |
-| :----------------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|       ![[Sine Aequo.png\|100]]       | [Sine Aequo](https://poe2db.tw/pt/Sine_Aequo)<br><br>Luva que faz congelar os inimigos mais rápido (Cai mais cometa) e aumenta o dano contra inimigos congelados.. <br><br>Perfeita como uma evolução da [Virtuosidade de Maligaro](https://poe2db.tw/pt/Maligaros_Virtuosity). Após *craftar* as joias.<br><br>Inclusive você pode ficar com essa luva, e colocar uma [Epifania de Cadigan](https://poe2db.tw/pt/Cadigans_Epiphany). |
+| :----------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| ![[Pasted image 20261207213639.png]] | https://poe2db.tw/us/Leopolds_Applause                                                                                                                                                                                                                                                                                                                                                                                                |
 
 | ![[Palma Orientadora dos Olhos.png\|100]] | [Palma Orientadora dos Olhos](https://br.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/5g877vDCa)<br><br>Cetro perfeito para usar até conseguir o [Pé de Galinha](https://poe2db.tw/pt/Sacred_Flame), substituto caso esteja jogando no SSF. |
 | :---------------------------------------: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
