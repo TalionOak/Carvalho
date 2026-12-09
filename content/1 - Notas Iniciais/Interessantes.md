@@ -1,7 +1,6 @@
 # Passivas maiores
 - A habilidade passiva "Postura Inabalável" foi reformulada. Agora ela concede: "Não pode ser atordoado levemente", "Os golpes recebidos durante a corrida acumulam 35% de atordoamento pesado em vez de atordoamento severo" e "O bônus de corrida é reduzido pela metade".
-- A habilidade passiva "Postura Inabalável" foi reformulada. Agora ela concede: "Não pode ser atordoado levemente", "Os golpes recebidos durante a corrida acumulam 35% de atordoamento pesado em vez de atordoamento severo" e "O bônus de corrida é reduzido pela metade".
-- <span style="color:rgb(255, 255, 0)">Removemos as fontes de Resistência Máxima, Frenesi e Cargas de Poder da Árvore de Habilidades Passivas, com exceção das Habilidades Passivas Notáveis ​​que concediam +2, que agora concedem +1 ao máximo de uma Carga.</span> 
+- <span style="color:rgb(255, 255, 0)">Removemos as fontes de Tolerancia, Frenesi e Cargas de Poder da Árvore de Habilidades Passivas, com exceção das Habilidades Passivas Notáveis ​​que concediam +2, que agora concedem +1 ao máximo de uma Carga.</span> 
 	- Habilidades passivas notáveis ​​que antes tinham +1 de Carga Máxima agora possuem valores maiores nos outros atributos com os quais estavam emparelhadas.
 - A habilidade especial exclusiva para ungidos "[Perigo Crescente](https://poe2db.tw/us/Growing_Peril)" agora concede 1% de aumento no dano de Caos ao longo do tempo por cada Resistência ao Caos máxima (anteriormente, 1% de aumento no dano de Caos ao longo do tempo por cada Volatilidade).
 ## Passivas menores

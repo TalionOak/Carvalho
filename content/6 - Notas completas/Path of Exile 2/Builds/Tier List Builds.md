@@ -4,41 +4,7 @@ Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]]
 ---
 # Tier List Builds
 Note que grande parte das builds eu não sou o criador! Mas dentro delas deve redirecionar para um criador de confiança..
-
-### Tier SS
-
-
-- [[Corte Giratório com Tufão]] 
-![[Pasted image 20260829194418.png|80]]![[Pasted image 20260829194429.png|80]] 
- 
-- [[Tiro de Precisão com Disparo de Gelo]]
-![[Pasted image 20260829184715.png|80]]![[Pasted image 20260829184701.png|80]]
-
-- [[Totem mágicos]]
-![[Pasted image 20260831180237.png|80]]
-
-- [[Kelari, Ruzhan e Navira (Lacaios)]]
-![[Pasted image 20260901160246.png|80]]![[Pasted image 20260901160301.png|80]]![[Pasted image 20260901160314.png|80]]
-
 ### Tier S
-
-- [[Ataque Giratório na Forma Oca]]
-![[Pasted image 20260829191945.png|80]]![[Pasted image 20260829191951.png|80]]
-
-- [[Cometa com Centelha]] 
-![[Pasted image 20260829200949.png|80]]![[Pasted image 20260829201001.png|80]]
-
-- [[Cometa com Nova Glacial]]
-![[Pasted image 20260829200949.png|80]]![[Pasted image 20260830202619.png|80]]
-
-- [[Céu em Queda com Centelha]]
-![[Pasted image 20260831191800.png|80]]![[Pasted image 20260829201001.png|80]]
-
-- [[Centelha]]
-![[Pasted image 20260829201001.png|80]]
-
-- [[Domadora de Bestas (Chefes)]]
-![[Pasted image 20260829203637.png|80]]
 
 - [[Granadas com Disparo Explosivo]]
 ![[Pasted image 20260829200818.png|80]]![[Pasted image 20260829200855.png|80]]
