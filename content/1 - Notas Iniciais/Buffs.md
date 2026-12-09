@@ -74,21 +74,21 @@
 - [Venopuncture](https://poe2db.tw/us/Venopuncture).
 
 # Campanha
-- Mais experiencia
+- Mais experiencia durante a campanha, não foi especificado como
 # Dano
 - O efeito do veneno agora tem uma duração base de 4 segundos
-- Introduzido o Veneno Necrótico
-- Sangramento mais forte
-- Sangramento +3 s
-- Surto Arcano +4 s
+- <span style="color:rgb(255, 255, 0)">Introduzido o Veneno Necrótico</span>
+- Todas as habilidades de sangramento recebem mais 15% de dano adicional
+- Sangramento +3s
+- Surto Arcano +4s
 - Incêndio +1s
 - Exposição +10% de dano
-- +3 espaços para patuas
+- +3 espaços para patuás
 - Armaduras totalmente destruídas +5% dano
 - Armadura Despedaçada +5% de dano
 - Extrair Empalar de um alvo Envenenado agora causa uma explosão
-- Atrofia funciona para dano de veneno e caos e tem +45% de dano aumentado
-
+- <span style="color:rgb(255, 255, 0)">Atrofia funciona para dano de veneno e caos e tem +45% de dano aumentado com todos os stacks.</span>
+- <span style="color:rgb(255, 255, 0)">Dano mágico nas varinhas, focos e cajados, agora são multiplicativos e não mais aditivos!</span>
 
 # Habilidades
 ## Arco
@@ -125,7 +125,7 @@
 - Habilidades que consomem congelamento estão 3x mais forte
 	- Munições de Fragmentações
 ## Elementais
-- Revido o tempo de recarga das seguintes habilidades:
+- O tempo de recarga das seguintes habilidades melhoram com velocidade de conjuração:
 	- Flameblast, Eye of Winter, Snap, and Lightning Conduit
 - Fireboll/Bola de Fogo
 	- Mais 40% de dano
@@ -135,6 +135,7 @@
 	- Mais 80% de dano
 - Snap/Rompimento
 	- Pode consumir 3 congelamentos
+	- Agora é tier 3 nas gemas de habilidade
 ## Maças
 - Armour Breaker
 	- A animação será mais rapida e rouba mais armadura
@@ -161,12 +162,11 @@
 - Essence Drain/Drenagem de Essência
 	- Mais 50% de dano no End Game
 - Contagion/Contágio
-	- Agora veneno espalha somente para 1 inimigo por vez e aplica decaimento 
+	- Agora veneno espalha somente para 1 inimigo por vez e aplica <span style="color:rgb(255, 255, 0)">decaimento</span>
 - Profane Ritual
-	- Agora aplica decaimento
+	- Agora aplica <span style="color:rgb(255, 255, 0)">decaimento</span>
 - Ravenous Swarm
 	- Ataca 40% mais rapido
-
 ## Primal
 - Lunar Assault
 	- Mais 10% de dano
@@ -194,7 +194,6 @@
 	- Mais 12% de dano por nivel
 - Wind Blast
 	- Mais 10% de dano por nivel
-
 ## Espirito
 - Habilidades de Estandarte
 	- Buffs no End Game com alcance maior e pecisam de menos gloria para usar
@@ -208,8 +207,7 @@
 	- Agora funciona tambem com habilidades de movimento
 - Wind Dancer
 	- Agora escala com qualquer arma
-
 ## Habilidades
-
 - Pode ser usado em magias e ataques
 	- Accelerated Growth, Accelerated Growth II, Catalysing Elements, Electromagnetism, Fan the Flames I, Fan the Flames II, Mana Flare, Living Lightning I, Living Lightning II, and Static Shocks.
+	- Escalando o dano com a habilidade suportada

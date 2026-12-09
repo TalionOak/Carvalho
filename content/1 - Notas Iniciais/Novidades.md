@@ -6,10 +6,10 @@
 - Suporte ao idioma turco em Path of Exile 2
 - Nova Classe: O Duelista
 	- Nova Ascensão: O Cavaleiro
-- Nova Ascensão: O Mestre de Armas
+	- Nova Ascensão: O Mestre de Armas
 - Nova Classe: A Sombra
 	- Nova Ascensão: O Assassino
-- Nova Ascensão: O Infiltrador
+	- Nova Ascensão: O Infiltrador
 - Nova habilidade de maça: Forja Fundida.
 - Nova habilidade de lança: Fúria Sanguinária.
 - Nova Habilidade Persistente da Feiticeira: Espíritos de Solerai
@@ -17,28 +17,32 @@
 	- Arranca as almas dos inimigos à sua frente, causando Dano do Caos. Remove o Decaimento de caos do inimigo para causar dano massivamente aumentado.
 - Nova habilidade: Dilacerar Almas, disponível em um novo item base, Cajado Dilacerante. 
 	- Essa habilidade remove a Decadência dos alvos para causar dano massivo, similar à Extração de Almas.
+- Ao morrer agora aparece quais os danos te matou (death summary)
+- Transição fluida entre teclado e controle
+- O AMD FSR foi atualizado para a versão 4.1, embora as GPUs que não são da AMD usem a versão 3.1.6.
+- Atualizei o NVidia DLSS para a versão 4.5.
+- Atualização do Intel XeSS para a versão 3.0.
+- Consumindo menos CPU com foco para GPU e Memoria na 1.1
 
 ## Novas passivas menores
 - Adicionamos 140 novas Habilidades Passivas com tema de Duelista à seção Duelista e Mercenário da Árvore de Habilidades Passivas.
-- Adicionadas 166 novas Habilidades Passivas com temática de Sombra à seção Sombra e Monge da Árvore de Habilidades Passivas.
-- Adicionamos 31 novas Habilidades Passivas com tema de Caçadora à seção de Caçadora e Patrulheira da Árvore de Habilidades Passivas.
-- Adicionamos 22 novas Habilidades Passivas com tema de Fissura à seção Guerreiro da Árvore de Habilidades Passivas.
-- Adicionadas 20 novas Habilidades Passivas que interagem com Habilidades de Fragmento à Árvore de Habilidades Passivas.
-- Adicionadas 37 novas Habilidades Passivas de Totem à seção de Guerreiro e Druida da Árvore de Habilidades Passivas.
-- Adicionadas 23 novas Habilidades Passivas de Magia Física e Imobilização à seção de Bruxa e Feiticeira da Árvore de Habilidades Passivas.
-- Adicionadas 23 novas Habilidades Passivas de Frasco de Mana à seção de Bruxa e Feiticeiro da Árvore de Habilidades Passivas.
-- Adicionadas 35 novas Habilidades Passivas de Frasco à seção de Caçadora e Patrulheira da Árvore de Habilidades Passivas.
-- Adicionadas 12 novas Habilidades Passivas de Decaimento à seção de Bruxa e Feiticeira da Árvore de Habilidades Passivas.
+- Adicionadas 166 novas Habilidades Passivas com temática de Sombra à seção Sombra.
+- Adicionamos 31 novas Habilidades Passivas com tema de Caçadora à seção de Caçadora.
+- Adicionamos 22 novas Habilidades Passivas com tema de Fissura à seção Guerreiro.
+- Adicionadas 20 novas Habilidades Passivas que interagem com Habilidades de Fragmento.
+- Adicionadas 37 novas Habilidades Passivas de Totem à seção de Guerreiro e Druida.
+- Adicionadas 23 novas Habilidades Passivas de Magia Física à seção de Bruxa e Feiticeira.
+- Adicionadas 23 novas Habilidades Passivas de Frasco de Mana à seção de Bruxa e Feiticeiro.
+- Adicionadas 35 novas Habilidades Passivas de Frasco à seção de Caçadora e Patrulheira.
+- Adicionadas 12 novas Habilidades Passivas de Decaimento à seção de Bruxa e Feiticeira.
 ## Novas passivas maiores
 - Adicionada uma nova Habilidade Passiva Fundamental ao sudeste da localização inicial do Duelista/Mercenário: Auxílio Emergencial. Esta habilidade permite que seus Companheiros usem seus Frascos de Vida quando sua Vida estiver baixa.
 - Adicionada uma nova Habilidade Passiva Fundamental ao sudeste da localização inicial do Duelista/Mercenário: Engenhosidade Trarthan. Esta habilidade permite o uso de Habilidades de Granada com qualquer Arma Marcial de Mão Principal, e as Habilidades de Granada requerem o consumo de 10 cargas de Frasco de Mana.
 - Adicionada uma nova Habilidade Passiva Fundamental a leste da localização inicial do Ranger/Caçadora: Arquearia Arcana. Esta habilidade permite equipar uma varinha enquanto empunha um arco, além de reduzir em 50% os bônus obtidos com a varinha equipada.
-- Adicionada uma nova Habilidade Passiva Fundamental ao nordeste da localização inicial da Bruxa/Feiticeira: Desintegração Murchante. Esta habilidade concede ao personagem Murcho o aumento do Dano de Acerto Caótico Recebido e impede que ele cause Dano ao Longo do Tempo.
+- Adicionada uma nova Habilidade Passiva Fundamental ao nordeste da localização inicial da Bruxa/Feiticeira: Desintegração Do caos. Esta habilidade concede ao personagem Decaimento dando um aumento no Dano Caótico e impede que ele cause Dano ao Longo do Tempo.
 - Adicionada uma nova Habilidade Passiva Fundamental ao noroeste da localização inicial da Bruxa/Feiticeira: Vontade Indomável. Esta habilidade concede Modificadores que adicionam uma porcentagem do seu Escudo de Energia máximo ao seu Limiar de Atordoamento ou Aflição, em vez de uma porcentagem da sua Mana máxima.
-- Adicionada uma nova Habilidade Passiva Fundamental ao nordeste da localização inicial de Sombra/Monge: Abraçar a Noite. Esta habilidade concede: Você não possui Espírito, Guarda Noturna Máxima Base é 100, +10 à Guarda Noturna Máxima por nível, o dano recebido é reservado da Guarda Noturna antes de ser absorvido pelo Escudo de Vida ou Energia, e a reserva de Guarda Noturna dura 5 segundos.
-
+- Adicionada uma nova Habilidade Passiva Fundamental ao nordeste da localização inicial de Sombra/Monge: Abraçar a Noite. Esta habilidade concede: Você não possui Espírito, Guarda Noturna Máxima Base é 100, +10 à Guarda Noturna Máxima por nível
 # Novos itens unicos
-
 -  Abyssus.
 -  Aegis Aurora.
 -  Agnar.
@@ -105,7 +109,6 @@
 -  Windripper.
 -  Winter's Bite.
 -  Zalatl's Ire.
-
 # Novas Gemas
 
 - New Lineage Support: Darktongue's Reproach.
@@ -120,6 +123,7 @@
 - New Lineage Support: Silas' Hunger.
 - New Lineage Support: Solerai's Spite.
 - New Lineage Support: Viridi's Lead.
+
 - New Support: Abundant Remnants I.
 - New Support: Abundant Remnants II.
 - New Support: Amplification.
