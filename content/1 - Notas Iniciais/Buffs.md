@@ -1,5 +1,5 @@
 # Itens unicos
-
+[Com imagem](https://pob.codes/tools/poe2/uniques/)
 - [Apron of Emiran](https://poe2db.tw/us/Apron_of_Emiran).
 - [Ashrend](https://poe2db.tw/us/Ashrend).
 - [Birth of Fury](https://poe2db.tw/Birth_of_Fury).
@@ -76,12 +76,6 @@
 # Campanha
 - Mais experiencia
 # Dano
-- Nova mecânica a várias habilidades do Caos: Decadência. 
-	- Decadência é um efeito negativo aplicado por certas habilidades do Caos, como Contágio, Drenagem de Essência e Ritual Profano, que pode ser removido por habilidades que interagem com Decadência, como Extração de Alma.
-- Golpes Iniciais. 
-	- Um Golpe é considerado um Golpe Inicial se o inimigo atingido estiver com uma porcentagem de vida acima de um certo limite (antes do dano do Golpe ser aplicado). Para Inimigos Normais, esse limite é de 65% ou mais, para Inimigos Mágicos é de 80%, para Inimigos Raros é de 90% e para Inimigos Únicos é de 95%.
-- Agora é possível consumir os efeitos Congelar e Imobilizar em inimigos várias vezes antes que a imobilização seja removida. 
-	- Por padrão, inimigos Normais e Mágicos podem ter seus efeitos Congelar ou Imobilizar consumidos uma única vez, inimigos Raros podem ter seus efeitos Congelar ou Imobilizar consumidos duas vezes e monstros Únicos três vezes.
 - O efeito do veneno agora tem uma duração base de 4 segundos
 - Introduzido o Veneno Necrótico
 - Sangramento mais forte
@@ -94,3 +88,128 @@
 - Armadura Despedaçada +5% de dano
 - Extrair Empalar de um alvo Envenenado agora causa uma explosão
 - Atrofia funciona para dano de veneno e caos e tem +45% de dano aumentado
+
+
+# Habilidades
+## Arco
+- Flecha Eletrocutante: 
+	- "Acertos contra alvos com hastes acopladas recebem 20% do dano como dano elétrico adicional
+- Flecha de Gás:
+	- 1 Nuvem, mas o dano está insano
+- Snipe/Tiro de precisão: 
+	- Pode consumir 3 congelamentos e funciona no modo Stealth
+- Sniper's Mark/Marca do Atirador:
+	- Agora dá mais cargas dependendo do inimigo
+- Spiral Volley/Saraivada Espiral:
+	- Velocidade de ataque deixa a animação mais rapida e +30% de dano
+- Stormcaller Arrow/Flecha de Invocar Tormenta:
+	- Mais 80% de dano
+- Toxic Domain/Dominio Toxico:
+	- Mais 20% de dano
+- Toxic Growth/Crescimento Tóxico:
+	- Ficou mais forte com qualidade no maximo, causando mais dano de veneno
+- Vine Arrow\Flecha de Vinhas:
+	- Mais 17% de dano
+## Bestas
+- Todas as Habilidades que consomem calor agora só consomem 5 de calor.
+- Artillery Ballista/Balista de Artilharia
+	- Mais 12% de dano
+- Gas Grenade/Granada de Gás
+	- Dano massivo na nuvem de veneno
+- Incendiary Shot/Tiro Incendiário
+	- Consome menos calor e causa dano mais rapido
+- Siege Ballista/Balista de Cerco
+	- Mais 40% de dano
+- Stormblast Bolts/Setas de explosão Tormentosa 
+	- Mais 240% de dano e mais 30% de dano multiplicativo se explodir usando um detonador
+- Habilidades que consomem congelamento estão 3x mais forte
+	- Munições de Fragmentações
+## Elementais
+- Revido o tempo de recarga das seguintes habilidades:
+	- Flameblast, Eye of Winter, Snap, and Lightning Conduit
+- Fireboll/Bola de Fogo
+	- Mais 40% de dano
+- Firestorm/Tempestade de Fogo
+	- Mais 200% de dano
+- Incinerate/Incineração
+	- Mais 80% de dano
+- Snap/Rompimento
+	- Pode consumir 3 congelamentos
+## Maças
+- Armour Breaker
+	- A animação será mais rapida e rouba mais armadura
+- Boneshatter
+	- Agora voce pode ganhar Cargas de Tolerancia/Endurance
+- Earthquake
+	- 25% mais rapido as animações
+- Earthshatter
+	- Agora tem mais pilares (aprox +1,521% de dano extra com 9 pilares) e 25% mais rapido as animações
+- Forge Hammer
+	- 25% mais rapido as animações
+- Infernal Cry
+	- Escala com o dano da arma
+- Leap Slam
+	-  A velocidade do pulo escala com velocidade de ataque
+- Molten Blast
+	- 25% mais rapido as animações, e quebra armadura com base no dano de incendio
+- Sunder
+	- 50% mais rapido as animações
+- Volcanic Fissure
+	- 25% mais rapido as animações
+- As fissuras fundidas (de habilidades como Fissura Vulcânica ou Martelo de Forja) agora podem atingir o mesmo alvo várias vezes se várias fissuras entrarem em erupção sob ele simultaneamente. 
+## Ocultista
+- Essence Drain/Drenagem de Essência
+	- Mais 50% de dano no End Game
+- Contagion/Contágio
+	- Agora veneno espalha somente para 1 inimigo por vez e aplica decaimento 
+- Profane Ritual
+	- Agora aplica decaimento
+- Ravenous Swarm
+	- Ataca 40% mais rapido
+
+## Primal
+- Lunar Assault
+	- Mais 10% de dano
+- Spell Totem
+	- Se usar carga recebe +10% de dano
+- Tornado
+	- Mais 50% de dano
+- Volcano
+	- Mais 10% de dano
+## Lanças
+- Explosive Spear
+	- Mais 50% de dano com carga
+- Glacial Lance
+	- Mais 80% de dano
+- Storm Lance
+	- Mais 120% de dano com carga
+- Wind Serpent's Fury
+	- Mais 200% de dano
+## Bastão
+- Falling Thunder
+	- Mais 10% de dano
+- Frozen Locus
+	- Mais 40% de dano
+- Wave of Frost
+	- Mais 12% de dano por nivel
+- Wind Blast
+	- Mais 10% de dano por nivel
+
+## Espirito
+- Habilidades de Estandarte
+	- Buffs no End Game com alcance maior e pecisam de menos gloria para usar
+- Barkskin
+	- Mais 10% de armadura
+- Plague Bearer
+	- Mais 40% de dano e aplica veneno necrotico
+- Overwhelming Presence
+	- Mais 99% de efeito aumentado
+- Trail of Caltrops
+	- Agora funciona tambem com habilidades de movimento
+- Wind Dancer
+	- Agora escala com qualquer arma
+
+## Habilidades
+
+- Pode ser usado em magias e ataques
+	- Accelerated Growth, Accelerated Growth II, Catalysing Elements, Electromagnetism, Fan the Flames I, Fan the Flames II, Mana Flare, Living Lightning I, Living Lightning II, and Static Shocks.

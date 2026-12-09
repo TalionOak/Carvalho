@@ -13,7 +13,29 @@
 - Nova habilidade de maça: Forja Fundida.
 - Nova habilidade de lança: Fúria Sanguinária.
 - Nova Habilidade Persistente da Feiticeira: Espíritos de Solerai
-- Nova Habilidade Oculta: Extração de Alma.
+- Nova Habilidade: Extração de Almas. 
+	- Arranca as almas dos inimigos à sua frente, causando Dano do Caos. Remove o Decaimento de caos do inimigo para causar dano massivamente aumentado.
+- Nova habilidade: Dilacerar Almas, disponível em um novo item base, Cajado Dilacerante. 
+	- Essa habilidade remove a Decadência dos alvos para causar dano massivo, similar à Extração de Almas.
+
+## Novas passivas menores
+- Adicionamos 140 novas Habilidades Passivas com tema de Duelista à seção Duelista e Mercenário da Árvore de Habilidades Passivas.
+- Adicionadas 166 novas Habilidades Passivas com temática de Sombra à seção Sombra e Monge da Árvore de Habilidades Passivas.
+- Adicionamos 31 novas Habilidades Passivas com tema de Caçadora à seção de Caçadora e Patrulheira da Árvore de Habilidades Passivas.
+- Adicionamos 22 novas Habilidades Passivas com tema de Fissura à seção Guerreiro da Árvore de Habilidades Passivas.
+- Adicionadas 20 novas Habilidades Passivas que interagem com Habilidades de Fragmento à Árvore de Habilidades Passivas.
+- Adicionadas 37 novas Habilidades Passivas de Totem à seção de Guerreiro e Druida da Árvore de Habilidades Passivas.
+- Adicionadas 23 novas Habilidades Passivas de Magia Física e Imobilização à seção de Bruxa e Feiticeira da Árvore de Habilidades Passivas.
+- Adicionadas 23 novas Habilidades Passivas de Frasco de Mana à seção de Bruxa e Feiticeiro da Árvore de Habilidades Passivas.
+- Adicionadas 35 novas Habilidades Passivas de Frasco à seção de Caçadora e Patrulheira da Árvore de Habilidades Passivas.
+- Adicionadas 12 novas Habilidades Passivas de Decaimento à seção de Bruxa e Feiticeira da Árvore de Habilidades Passivas.
+## Novas passivas maiores
+- Adicionada uma nova Habilidade Passiva Fundamental ao sudeste da localização inicial do Duelista/Mercenário: Auxílio Emergencial. Esta habilidade permite que seus Companheiros usem seus Frascos de Vida quando sua Vida estiver baixa.
+- Adicionada uma nova Habilidade Passiva Fundamental ao sudeste da localização inicial do Duelista/Mercenário: Engenhosidade Trarthan. Esta habilidade permite o uso de Habilidades de Granada com qualquer Arma Marcial de Mão Principal, e as Habilidades de Granada requerem o consumo de 10 cargas de Frasco de Mana.
+- Adicionada uma nova Habilidade Passiva Fundamental a leste da localização inicial do Ranger/Caçadora: Arquearia Arcana. Esta habilidade permite equipar uma varinha enquanto empunha um arco, além de reduzir em 50% os bônus obtidos com a varinha equipada.
+- Adicionada uma nova Habilidade Passiva Fundamental ao nordeste da localização inicial da Bruxa/Feiticeira: Desintegração Murchante. Esta habilidade concede ao personagem Murcho o aumento do Dano de Acerto Caótico Recebido e impede que ele cause Dano ao Longo do Tempo.
+- Adicionada uma nova Habilidade Passiva Fundamental ao noroeste da localização inicial da Bruxa/Feiticeira: Vontade Indomável. Esta habilidade concede Modificadores que adicionam uma porcentagem do seu Escudo de Energia máximo ao seu Limiar de Atordoamento ou Aflição, em vez de uma porcentagem da sua Mana máxima.
+- Adicionada uma nova Habilidade Passiva Fundamental ao nordeste da localização inicial de Sombra/Monge: Abraçar a Noite. Esta habilidade concede: Você não possui Espírito, Guarda Noturna Máxima Base é 100, +10 à Guarda Noturna Máxima por nível, o dano recebido é reservado da Guarda Noturna antes de ser absorvido pelo Escudo de Vida ou Energia, e a reserva de Guarda Noturna dura 5 segundos.
 
 # Novos itens unicos
 
@@ -83,3 +105,88 @@
 -  Windripper.
 -  Winter's Bite.
 -  Zalatl's Ire.
+
+# Novas Gemas
+
+- New Lineage Support: Darktongue's Reproach.
+- New Lineage Support: Greatwolf's Bane.
+- New Lineage Support: Hyrri's Draw.
+- New Lineage Support: Innocence's Ambition.
+- New Lineage Support: Lundara's Gale.
+- New Lineage Support: Meginord's Pride.
+- New Lineage Support: Ngamahu's Fire.
+- New Lineage Support: Sevira's Devotion.
+- New Lineage Support: Sevira's Malice.
+- New Lineage Support: Silas' Hunger.
+- New Lineage Support: Solerai's Spite.
+- New Lineage Support: Viridi's Lead.
+- New Support: Abundant Remnants I.
+- New Support: Abundant Remnants II.
+- New Support: Amplification.
+- New Support: Ancestral Advantage.
+- New Support: Ancestral Inferno.
+- New Support: Armour Implosion.
+- New Support: Atmospheric Mana.
+- New Support: Beguiling Shades.
+- New Support: Blade Eruption.
+- New Support: Blood Reave.
+- New Support: Bloodthirst.
+- New Support: Breaking Pin.
+- New Support: Cleaving Stance.
+- New Support: Cold Inhibitor.
+- New Support: Combustion.
+- New Support: Conceal.
+- New Support: Decay.
+- New Support: Defensive Stance.
+- New Support: Dismember I.
+- New Support: Dismember II.
+- New Support: Durability II.
+- New Support: Elemental Penetration.
+- New Support: Eroding Sands.
+- New Support: Escalating Totems.
+- New Support: Excision.
+- New Support: Explosive Retreat.
+- New Support: Fire Inhibitor.
+- New Support: Font of Anger.
+- New Support: From the Icy Brink.
+- New Support: Galvanising Blades I.
+- New Support: Galvanising Blades II.
+- New Support: Glorious Carnage.
+- New Support: Gouge.
+- New Support: Grounding Rod.
+- New Support: Growing Storm.
+- New Support: Imminent Doom.
+- New Support: Impaling Blade I.
+- New Support: Impaling Blade II.
+- New Support: Impaling Blade III.
+- New Support: Infernal Empowerment.
+- New Support: Infusion Inhibitor.
+- New Support: Lightning Inhibitor.
+- New Support: Lunar Bombardment.
+- New Support: Multitrap.
+- New Support: Open Wound.
+- New Support: Open Wound II.
+- New Support: Overchannel.
+- New Support: Overpowering Fury.
+- New Support: Pinned.
+- New Support: Planned Fuse.
+- New Support: Prolonged Electrocution.
+- New Support: Puppet Master I.
+- New Support: Puppet Master II.
+- New Support: Quench.
+- New Support: Reprieve.
+- New Support: Resilient Shades I.
+- New Support: Resilient Shades II.
+- New Support: Sandstorm.
+- New Support: Searing Flame III.
+- New Support: Sharpened Blades.
+- New Support: Shattering Parry.
+- New Support: Sitting Duck.
+- New Support: Skitterbots.
+- New Support: Spectral Staggershot.
+- New Support: Spectral Twinshot.
+- New Support: Splintering Ice.
+- New Support: Unstable Ground.
+- New Support: Vampirism.
+- New Support: Volatile Shades.
+- New Support: Wind Blades.
