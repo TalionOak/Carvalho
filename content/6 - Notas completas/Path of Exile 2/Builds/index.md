@@ -5,7 +5,7 @@ Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]]
 
 # Meus guias
 
-# [[Tier List Builds]]
+# [[Tier List Builds 0.5]]
 
 ## Versão 1.0 Full Release
 

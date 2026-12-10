@@ -1,4 +1,4 @@
-![[Pasted image 20260830202619.png|80]]
+![[Pasted image 20260830202619.png|80]]![[Pasted image 20261209213255.png|80]]
 
 ---
 Geralmente é feita com a Cronomante, mas existe outras variantes como Tempesta e o Mercenário Gemante.
