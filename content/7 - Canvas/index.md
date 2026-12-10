@@ -1,1 +1,1 @@
-![[Mapa de todas as mecanicas.canvas]]![[Resumo da nova liga em Canvas.canvas]]![[Sekhemas e suas recompensas.canvas]]![[Templo Vaal.canvas]]
+![[Mapa de todas as mecanicas.canvas]]![[Resumo da 0.5.canvas]]![[Sekhemas e suas recompensas.canvas]]![[Templo Vaal.canvas]]
