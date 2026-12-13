@@ -19,7 +19,7 @@ Regex Campanha
 
 # Versão 1.0
 
-Campanha - [PobIn](https://pobb.in/nikcP7rle9zy)
+Campanha - [PobIn](https://pobb.in/nikcP7rle9zy) - [SolveDexile](https://app.solvedexile.com/b/vv3vve4)
 
 
 # Conjunto de Armas
