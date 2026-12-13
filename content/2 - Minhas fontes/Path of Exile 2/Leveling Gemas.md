@@ -14,7 +14,7 @@ Gemas de Suporte nível 2: II
 Gemas de Habilidade VII
 Segundo conjunto de armas: 8
 # Ato 3
-Nível máx. 42
+Nível máx. 45
 Gemas de Suporte nível 3: III
 Gemas de Habilidade IX 
 Segundo conjunto de armas: 12
@@ -24,5 +24,14 @@ Gemas de Suporte nível 4: IV
 Gemas de Habilidade XI
 Segundo conjunto de armas: 16
 
-# Interlúdio
-Nível máx. 65
+# Ato 5
+Nível máx. 60
+Gemas de Suporte nível 4: V
+Gemas de Habilidade 
+Segundo conjunto de armas: 22
+
+# Ato 6
+Nível máx. 64
+Gemas de Suporte nível 4: V
+Gemas de Habilidade 
+Segundo conjunto de armas: 24

@@ -8,22 +8,19 @@ Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]], [[Feiticeira]], [[Tempest
 | ---------- | ----------- | ----- | ----------- | --------------- |
 | Feiticeira | Tempesta    | ⭐⭐⭐   | ⭐⭐⭐⭐⭐       | NÃO             |
 # Build atualizada ao vivo abaixo
-[![[Path of Building.png\|100]]](pob2://pobbin/N29c9agSgW7A)[![[poe.ninja.png\|100]]](https://poe.ninja/poe2/profile/TalionOak-5124)[![[Screenshot_1.png|150]]](https://pobb.in/N29c9agSgW7A)
+[![[Path of Building.png\|100]]]()[![[poe.ninja.png\|100]]](https://poe.ninja/poe2/profile/TalionOak-5124)[![[Screenshot_1.png|150]]]()
 *<span style="color:rgb(255, 192, 0)">Clique na foto para acessar o site com a build!</span>
 # Seguir a build
 
-- [Level 1~15](https://pathofexile2.com/br/build/WOEooiE)
-- [Level 16~21](https://pathofexile2.com/br/build/zOpvdsz)
-- [Level 22 ~ Ascenção](https://pathofexile2.com/br/build/lEv33I1)
-- [Level 23~38](https://pathofexile2.com/br/build/prdMXIQ)
-- [Level 39~65](https://pathofexile2.com/br/build/xEXN8F6)
+Regex Campanha
+```
+"resist|ge.* l|dan.*gico|quant.* r|vel.* mov"
+```
 
-## Outras versões 0.5
-- Nível 65 - Barata - [Maxroll](https://maxroll.gg/poe2/pob/ebl1m20t) - [PobIn](https://pobb.in/t-7jJ8srC-ze) - [PoENinja](https://poe.ninja/poe2/pob/2627a) - [PoE2DB](https://poe2db.tw/pob/B89ehoiXw6)
-- Nível 90 - Mediana - ![[Orbe Divino.png|20]]50 Orbe Divinos - [Maxroll](https://maxroll.gg/poe2/pob/9kk0a60x) - [PobIn](https://pobb.in/Wz4ZhMZWC4I6) - [PoENinja](https://poe.ninja/poe2/pob/26276) - [PoE2DB](https://poe2db.tw/pob/MhVObSBVjT)
-- Nível 100 - Final - ![[Orbe Divino.png|20]]+1000 Orbe Divino  [Maxroll](https://maxroll.gg/poe2/pob/aml1l70t) - [PobIn](https://pobb.in/0iRg9izchzwp) - [PoENinja](https://poe.ninja/poe2/pob/26273) - [PoE2DB](https://poe2db.tw/pob/XkwBMBRrI9)
+# Versão 1.0
 
-# Requisitos
+Campanha - [PobIn](https://pobb.in/nikcP7rle9zy)
+
 
 # Conjunto de Armas
 
@@ -79,12 +76,6 @@ Você só deve ter ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240
 | ![[Caça-cabeças.png]] | [Caça-cabeças](https://br.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/op4BqzXkcl)<br><br>Cinto muito bom se você planeja fazer Mapas, ou qualquer conteúdo que tenha muito monstros raros como expedição por exemplo..<br><br>Lembre-se que ela perde os efeitos conforme passa o tempo, então não é um cinto ideal para enfrentar chefes.. |
 | :-------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
-# ![[Do Nada.png|40]]Joia Do Nada
-Como esses pontos não aparece direito nos outros sites de *Builds*, deixei uma imagem para você saber quais pontos pegar ao conseguir uma ![[Do Nada.png|20]]<span style="color:rgb(223, 99, 17)">Do Nada</span>. 
-
-De preferencia, tente pegar uma que possibilita alocar pontos próximo ao Conduíte.
-
-![[{9AAA0F3C-C94B-4E35-9B7F-001365528971}.png|352]]
 # Como *Craftar* os itens da build
 
 [[Craftings|Veja todos os Crafts clicando aqui]]
@@ -103,3 +94,7 @@ A build funciona envolta de <span style="color:rgb(0, 176, 80)">afecções eleme
 "!reduced.*crit" "!avoid.*ail"
 ```
 
+## Outras versões 0.5
+- Nível 65 - Barata - [Maxroll](https://maxroll.gg/poe2/pob/ebl1m20t) - [PobIn](https://pobb.in/t-7jJ8srC-ze) - [PoENinja](https://poe.ninja/poe2/pob/2627a) - [PoE2DB](https://poe2db.tw/pob/B89ehoiXw6)
+- Nível 90 - Mediana - ![[Orbe Divino.png|20]]50 Orbe Divinos - [Maxroll](https://maxroll.gg/poe2/pob/9kk0a60x) - [PobIn](https://pobb.in/Wz4ZhMZWC4I6) - [PoENinja](https://poe.ninja/poe2/pob/26276) - [PoE2DB](https://poe2db.tw/pob/MhVObSBVjT)
+- Nível 100 - Final - ![[Orbe Divino.png|20]]+1000 Orbe Divino  [Maxroll](https://maxroll.gg/poe2/pob/aml1l70t) - [PobIn](https://pobb.in/0iRg9izchzwp) - [PoENinja](https://poe.ninja/poe2/pob/26273) - [PoE2DB](https://poe2db.tw/pob/XkwBMBRrI9)
