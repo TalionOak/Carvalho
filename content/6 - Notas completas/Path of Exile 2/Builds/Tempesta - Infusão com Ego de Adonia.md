@@ -1,4 +1,4 @@
-Status: #fim
+wStatus: #fim
 Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]], [[Feiticeira]], [[Tempesta]], [[Dano de Gelo]], [[Dano de fogo]], [[Dano de Raio]]
 
 ---
@@ -18,8 +18,10 @@ Regex Campanha
 ```
 
 # Versão 1.0
+	
+Campanha - [PobIn](https://pobb.in/vZdLLOhWtWOy) - [SolveDexile](https://app.solvedexile.com/b/897ce2a).
 
-Campanha - [PobIn](https://pobb.in/nikcP7rle9zy) - [SolveDexile](https://app.solvedexile.com/b/vv3vve4)
+[Joias](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACp2SXWrDMBCE7zLPoujPtqyrlBAUe1NUVNtYcptgdPeihhaXmgayT1pG32iZ1YqYXFoi7IpxSn4cYBGpW2Z3CoTMvvQI-7wiXSeChRt6MJx9SDTfBN_Dgi5T8J1PTwU4KtU0xhjeGjC8u7BQeeHND7BtZuh9LP497NmFSJntmmip6qquFa83Jjv0ofD3BhJa8IZzU_3vtT-JbButRSN0-xCtjTSVrMxDtFBcSW241HdSYN8b6sZlSH9yF7lc-Ynpts_jpt8cO5foZZyvv77FK31QQC71CSMuEGo3AgAA).
 
 
 # Conjunto de Armas
@@ -66,16 +68,20 @@ Você só deve ter ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240
 | :----------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | ![[Pasted image 20261207213639.png]] | https://poe2db.tw/us/Leopolds_Applause                                                                                                                                                                                                                                                                                                                                                                                                |
 
-| ![[Palma Orientadora dos Olhos.png\|100]] | [Palma Orientadora dos Olhos](https://br.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/5g877vDCa)<br><br>Cetro perfeito para usar até conseguir o [Pé de Galinha](https://poe2db.tw/pt/Sacred_Flame), substituto caso esteja jogando no SSF. |
-| :---------------------------------------: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   ![[Pasted image 20261209004919.png]]    | [Cabresto do Sofrimento](https://poe2db.tw/us/Yoke_of_Suffering)                                                                                                                                                                                     |
-
 | ![[Sangue Mágico.png]] | [Sangue Mágico](https://br.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/EBbGoqdVu5)<br><br>Cinto muito bom para usar em qualquer versão da *build*, você pode pegar 2 [Legado](https://poe2db.tw/pt/Mageblood#MagesLegacyRef) de Diamante, 1 [Legado](https://poe2db.tw/pt/Mageblood#MagesLegacyRef) de Bismuto e 1 [Legado](https://poe2db.tw/pt/Mageblood#MagesLegacyRef) de Mercúrio.<br><br>Mas vai de como está os seus itens, você pode personalizar dependendo da sua necessidade. |
 | :--------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 | ![[Caça-cabeças.png]] | [Caça-cabeças](https://br.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/op4BqzXkcl)<br><br>Cinto muito bom se você planeja fazer Mapas, ou qualquer conteúdo que tenha muito monstros raros como expedição por exemplo..<br><br>Lembre-se que ela perde os efeitos conforme passa o tempo, então não é um cinto ideal para enfrentar chefes.. |
 | :-------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
+# Kulemak
+
+| Modificadores                                         |
+| ----------------------------------------------------- |
+| Ganha (8—12)% do dano como dano de frio adicional     |
+| Chance de golpe crítico aumentada em (25—40)%         |
+| +1 de cargas de poder máximas                         |
+| Habilidades meta ganham energia aumentada em (10—16)% |
 # Como *Craftar* os itens da build
 
 [[Craftings|Veja todos os Crafts clicando aqui]]
