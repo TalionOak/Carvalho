@@ -1,8 +1,8 @@
-wStatus: #fim
+Status: #fim
 Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]], [[Feiticeira]], [[Tempesta]], [[Dano de Gelo]], [[Dano de fogo]], [[Dano de Raio]]
 
 ---
-![](https://youtu.be/yx0YorhweGw)
+![](https://www.youtube.com/watch?v=qj8oakyyHLU)
 
 | Classe     | Ascendencia | Custo | Dificuldade | Começo de Liga? |
 | ---------- | ----------- | ----- | ----------- | --------------- |
@@ -21,13 +21,14 @@ Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]], [[Feiticeira]], [[Tempest
 2º Conjunto de armas
 - ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/pt/Frost_Bomb);
 - ![[Tempestade de Fogo.png|20]][<span style="color:rgb(255, 192, 0)">Tempestade de Fogo </span>](https://poe2db.tw/pt/Firestorm) ;
-Restante é conjunto diferente...
+Restante é 1º conjunto de armas...
 
 O 2º Conjunto de armas é para gerar infusões e ser consumida com a ![[Tempestade de Fogo.png|20]][<span style="color:rgb(255, 192, 0)">Tempestade de Fogo </span>](https://poe2db.tw/pt/Firestorm), assim você vai gerar as cargas de poder com o ponto "[Infusão de Poder](https://poe2db.tw/pt/Infusion_of_Power)". 
+O 1º Conjunto de armas é para dar mais dano nos inimigos..
 
 Depois trocar para o 1º conjunto de armas e consumir as cargas de poder com o ![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/pt/Adonias_Ego) .
 
-## ![[Cargas de Poder.png|30]]<span style="color:rgb(255, 0, 0)">ATENÇÃO!</span>
+## ![[Cargas de Poder.png|30]] <span style="color:rgb(255, 0, 0)">ATENÇÃO!</span>
 <span style="color:rgb(255, 0, 0)">Se estiver gerando carga de poder com a Varinha na mão, você errou no conjunto de armas!</span>
 Você só deve ter ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240)">Carga de poder</span> para ativar o *buff* ![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/pt/Adonias_Ego) da varinha, se você continuar com  ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240)">Carga de poder</span> e o buff ativo simultaneamente, você vai ficar com resistências elementais negativas e vai morrer muito mais nos mapas!! Após ativar o ![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/pt/Adonias_Ego), você não deve ter ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240)">Cargas de Poder</span>!
 # Rotação do combo
@@ -64,11 +65,12 @@ Você só deve ter ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240
 | :-------------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | ![[Caça-cabeças.png\|153]]  | [Caça-cabeças](https://br.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/op4BqzXkcl)<br><br>Cinto muito bom se você planeja fazer Mapas, ou qualquer conteúdo que tenha muito monstros raros como expedição por exemplo..<br><br>Lembre-se que ela perde os efeitos conforme passa o tempo, então não é um cinto ideal para enfrentar chefes.. |
 
-# Kulemak
+# ![[Pasted image 20261031235753.png|42]] Kulemak
 
-| Modificadores                                         |
+| Modificadores para ficar de olho                      |
 | ----------------------------------------------------- |
 | Ganha (8—12)% do dano como dano de frio adicional     |
+| Ganha (8—12)% do dano como dano elétrico adicional    |
 | Chance de golpe crítico aumentada em (25—40)%         |
 | +1 de cargas de poder máximas                         |
 | Habilidades meta ganham energia aumentada em (10—16)% |
@@ -87,7 +89,7 @@ A build funciona envolta de <span style="color:rgb(0, 176, 80)">afecções eleme
 "!reduced.*crit" "!avoid.*ail"
 ```
 
-# [[Craftings|Como *Craftar* os itens da build]]
+# [[Craftings|Como ´Craftar´ os itens da build]]
 ## Outras versões 0.5
 - Nível 65 - Barata - [Maxroll](https://maxroll.gg/poe2/pob/ebl1m20t) - [PobIn](https://pobb.in/t-7jJ8srC-ze) - [PoENinja](https://poe.ninja/poe2/pob/2627a) - [PoE2DB](https://poe2db.tw/pob/B89ehoiXw6)
 - Nível 90 - Mediana - ![[Orbe Divino.png|20]]50 Orbe Divinos - [Maxroll](https://maxroll.gg/poe2/pob/9kk0a60x) - [PobIn](https://pobb.in/Wz4ZhMZWC4I6) - [PoENinja](https://poe.ninja/poe2/pob/26276) - [PoE2DB](https://poe2db.tw/pob/MhVObSBVjT)
