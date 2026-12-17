@@ -11,7 +11,7 @@ Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]]
 
 | Nome                                     | Classe     | Custo | Dificuldade | Começo de Liga? |
 | ---------------------------------------- | ---------- | ----- | ----------- | --------------- |
-| [[Tempesta - Infusão com Ego de Adonia]] | Feiticeira | ⭐⭐⭐⭐  | ⭐⭐⭐⭐⭐       | NÃO             |
+| [[Tempesta - Infusão com Ego de Adonia]] | Feiticeira | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐       | SIM             |
 ## Versão 0.5 Early Access 
 
 | Nome                                        | Classe     | Custo | Dificuldade | Começo de Liga? |
