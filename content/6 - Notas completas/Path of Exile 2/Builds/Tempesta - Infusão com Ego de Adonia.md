@@ -14,7 +14,7 @@ Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]], [[Feiticeira]], [[Tempest
 # Guia Versão 1.0 link abaixo
 
 - Versão PoBIn - https://pobb.in/LqDMdQi8P3um 
-- Versão SolveDexile - https://app.solvedexile.com/b/thwksv7
+- Versão SolveDexile - https://app.solvedexile.com/b/thwksv7 - (Geralmente mais atualizado)
 
 # Conjunto de Armas
 
@@ -43,7 +43,7 @@ Você só deve ter ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240
 6. ![[Pináculo do Poder.png|20]]<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>
 - Esse *buff* deve durar 20 ~ 40 segundos, dependendo do investimento feito na build..
 ## No mapa
-1. ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/pt/Frost_Bomb);
+1. ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/pt/Frost_Bomb) - Somente se faltar infusão.. acontece nos até ficar mais forte;
 2. ![[Tormenta de Mana.png|20]][<span style="color:rgb(255, 192, 0)">Tormenta de Mana </span>](https://poe2db.tw/pt/Mana_Tempest);
 3. ![[Centelha.png|20]][<span style="color:rgb(255, 192, 0)">Centelha</span>](https://poe2db.tw/pt/Spark);
 - Se você tiver bastante infusões no momento, pode já resetar o ![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/pt/Adonias_Ego)
@@ -89,6 +89,7 @@ A build funciona envolta de <span style="color:rgb(0, 176, 80)">afecções eleme
 "!reduced.*crit" "!avoid.*ail"
 ```
 
+Outro ponto importante é o dano, se faltar dano, você não vai conseguir congelar os inimigos e deve cair nada de cometa.. então você precisa constantemente de infusão para aumentar o dano da centelha e de dano.. O dano vem do nível das magias..
 # [[Craftings|Como ´Craftar´ os itens da build]]
 ## Outras versões 0.5
 - Nível 65 - Barata - [Maxroll](https://maxroll.gg/poe2/pob/ebl1m20t) - [PobIn](https://pobb.in/t-7jJ8srC-ze) - [PoENinja](https://poe.ninja/poe2/pob/2627a) - [PoE2DB](https://poe2db.tw/pob/B89ehoiXw6)
