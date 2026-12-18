@@ -14,7 +14,7 @@ Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]], [[Feiticeira]], [[Tempest
 # Guia Versão 1.0 link abaixo
 
 - Versão PoBIn - https://pobb.in/LqDMdQi8P3um 
-- Versão SolveDexile - https://app.solvedexile.com/b/s7ngab8
+- Versão SolveDexile - https://app.solvedexile.com/b/thwksv7
 
 # Conjunto de Armas
 
