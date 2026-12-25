@@ -38,7 +38,7 @@ Cidades Vaal ou qualquer outra cidade.
 # Tábuas
 
 Comprar 2 tábuas com:
-- [Comprar](https://br.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/LgOmDQMZtn)
+- [Comprar](https://br.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACo2OTWrDMBSErxJmLUIinMbRAXqC7EoQcvRcHsiy8ZNKi9FhcpZeLDg_EEgWWc1iZj6-CZJcygIzoR8S9xEGQsc8uiYQikL6GwgG-_9Tk93C0-KTondQl6PAfE33iYseCi2HROO1YA-DQSj7fnkNG3PX0Gj71mYhsSN1jiPHbyj8uJBpFuk4wqxXRcGzzB4epnVBqKgbk36HwEdOy1nC6rre6a2utH6i6M3blGqr69WuXn88QF6cD-VQzhXTi5c2AQAA)
 - <span style="color:rgb(255, 192, 0)">Dádivas do Ventre têm de chance de serem obtidas com um nível superior</span>
 - <span style="color:rgb(255, 192, 0)">Quantidade de Dádivas do Ventre encontradas no mapa aumentada</span>
 Prioridade no nível superior..
@@ -49,7 +49,7 @@ Prioridade no nível superior..
 - Regex para Dádivas do Ventre de Nível Superior
 
 Comprar 2 tábuas com:
-- [Comprar](https://br.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/pJgXDzoJS0)
+- [Comprar](https://br.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnXOQWoDMQyF4auEtzYhMUnj-AA9QXYlGE-sKQKPZ7DskjD4MD1LL1amaRcl7UoLSR__DCm-VIGdMU6FxwQLoUvNvouEplBuE8Hi9PHeVb8KtHqmFDzU16PAvsw_Jz4FKPQcC-X7ggMsJqEaxvV9uFSHjrIbe1eFxGUaPCdOr1B487HSEjJwgt1umkJgWToCbO-jUFPfJl2nyBcu6yXCaWOO-qB3Wj8oev9LKbn-h-wO2myOZvv0YOzNHyXndm6fX40mGj0BAAA)
 - <span style="color:rgb(255, 192, 0)">Quantidade de Dádivas do Ventre encontradas no mapa aumentada</span>
 
 ```

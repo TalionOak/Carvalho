@@ -13,9 +13,14 @@ Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]], [[Feiticeira]], [[Tempest
 *<span style="color:rgb(255, 192, 0)">Clique na foto para acessar o site com a build!</span>
 # Guia Versão 1.0 link abaixo
 
-- Versão PoBIn - https://pobb.in/LqDMdQi8P3um 
+- Versão PoBIn - https://pobb.in/ipbdWfWViW56
 - Versão SolveDexile - https://app.solvedexile.com/b/thwksv7 - (Geralmente mais atualizado)
 
+
+[Afinidades do Pale Sovereign's Demand](https://br.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACoWPTQrCMBgF7_LWQZL-Jc1VpEhsIwRiWpovRWlzd6m6cCG6nnkMb0UkQylCrxgncmOARrR9ms3ZW2T25BH6uILuk4WGCQMYLs6TnV_ADdCwt8m73tFhH5yKuhK1UlLxTTTI7KtUqprLVqq22EqO3O3aO9KPKdD_jFCN5Fy0Vfkj8ykJ5I5hMT7Z_fLVBWiRc5cfp4-tCQkBAAA)
+- Concede Greater Arcana Affinity
+- Moderate Aegis Affinity
+- Lesser Arcana Affinity ou Lesser Aegis Affinity
 # Conjunto de Armas
 
 2º Conjunto de armas
@@ -37,7 +42,7 @@ Você só deve ter ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240
 1. ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/pt/Frost_Bomb);
 2. Coleta as Infusões;
 3. ![[Tempestade de Fogo.png|20]][<span style="color:rgb(255, 192, 0)">Tempestade de Fogo </span>](https://poe2db.tw/pt/Firestorm);
-4. Se você não ganhar 7 Cargas de Poder;
+4. Se você não ganhar o MÁXIMO de Cargas de Poder;
 	1.  ![[Tempestade de Fogo.png|20]][<span style="color:rgb(255, 192, 0)">Tempestade de Fogo </span>](https://poe2db.tw/pt/Firestorm) de novo. ![[Reminiscência da Tempestade.png|20]][<span style="color:rgb(255, 192, 0)">Reminiscência da Tempestade</span>](https://poe2db.tw/pt/Storms_Recollection) vai ativar te dando infusões extra;
 5. Usa ![[Centelha.png|20]][<span style="color:rgb(255, 192, 0)">Centelha</span>](https://poe2db.tw/pt/Spark) para trocar o Conjunto de Armas
 6. ![[Pináculo do Poder.png|20]]<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>
@@ -81,15 +86,27 @@ A build funciona envolta de <span style="color:rgb(0, 176, 80)">afecções eleme
 
 - Em português
 ```
-"!res.*-li.*af" "!mo.* cr.* red"
+"!res.*-li.*af" "Corrompido"
 ```
 
 - Em Inglês
 ```
-"!reduced.*crit" "!avoid.*ail"
+"!avoid.*ail"
 ```
 
 Outro ponto importante é o dano, se faltar dano, você não vai conseguir congelar os inimigos e deve cair nada de cometa.. então você precisa constantemente de infusão para aumentar o dano da centelha e de dano.. O dano vem do nível das magias..
+
+### Regex Campanha
+Regex dos vendedores do Ato 1 ao Ato 2:
+```
+"resist|ge.* l|dan.*gico|quant.* r|vel.* mov"
+```
+
+Regex dos vendedores do Ato 3 em diante:
+```
+"es.* energia|nivel.* hab|quant.* r" "!armad" "!eva"
+```
+
 # [[Craftings|Como ´Craftar´ os itens da build]]
 ## Outras versões 0.5
 - Nível 65 - Barata - [Maxroll](https://maxroll.gg/poe2/pob/ebl1m20t) - [PobIn](https://pobb.in/t-7jJ8srC-ze) - [PoENinja](https://poe.ninja/poe2/pob/2627a) - [PoE2DB](https://poe2db.tw/pob/B89ehoiXw6)

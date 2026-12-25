@@ -1,4 +1,4 @@
-
+	
 
 Status: #inicio 
 Tags: [[Path of Exile 2]]
@@ -214,3 +214,8 @@ Verifique se os valores estão altos
 "cris.* ad"
 ```
 
+# Tábua do Supervisor
+
+```
+Exilado adicional
+```
