@@ -4,7 +4,7 @@ Tags: [[Path of Exile 2]], [[Mecânicas do Atlas]], [[Farm]], [[Ritual]]
 ---
 # Farm de Presságios do Ritual
 
-![](https://www.youtube.com/watch?v=-jx3cj4F2lQ)
+![](https://www.youtube.com/watch?v=CpzofTjVFXM)
 
 Os Altares Ritualísticos absorvem os monstros derrotados dentro de seus círculos. Após derrotar monstros suficientes, o ritual pode ser ativado.
 
