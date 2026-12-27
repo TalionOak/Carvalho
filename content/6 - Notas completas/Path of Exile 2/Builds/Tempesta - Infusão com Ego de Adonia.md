@@ -27,11 +27,13 @@ Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]], [[Feiticeira]], [[Tempest
 - ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/pt/Frost_Bomb);
 - ![[Tempestade de Fogo.png|20]][<span style="color:rgb(255, 192, 0)">Tempestade de Fogo </span>](https://poe2db.tw/pt/Firestorm) ;
 Restante é 1º conjunto de armas...
+Gemas espiritais não mexer;
+
+Ativar a arma nos dois conjuntos de armas clicando com o botão esquerdo do mouse
+![[Pasted image 20261225224416.png|117]]
 
 O 2º Conjunto de armas é para gerar infusões e ser consumida com a ![[Tempestade de Fogo.png|20]][<span style="color:rgb(255, 192, 0)">Tempestade de Fogo </span>](https://poe2db.tw/pt/Firestorm), assim você vai gerar as cargas de poder com o ponto "[Infusão de Poder](https://poe2db.tw/pt/Infusion_of_Power)". 
 O 1º Conjunto de armas é para dar mais dano nos inimigos..
-
-Depois trocar para o 1º conjunto de armas e consumir as cargas de poder com o ![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/pt/Adonias_Ego) .
 
 ## ![[Cargas de Poder.png|30]] <span style="color:rgb(255, 0, 0)">ATENÇÃO!</span>
 <span style="color:rgb(255, 0, 0)">Se estiver gerando carga de poder com a Varinha na mão, você errou no conjunto de armas!</span>
