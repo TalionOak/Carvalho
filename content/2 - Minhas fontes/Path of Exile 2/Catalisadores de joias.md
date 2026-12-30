@@ -24,8 +24,8 @@ Catalisadores adiciona qualidade que **<span style="color:rgb(255, 192, 0)">melh
 
 Você pode ver todos os modificadores que são influenciados por catalisadores acessando o PoE2DB abaixo:
 - [Rubi](https://poe2db.tw/us/Ruby)
-- [Esmeralda](https://poe2db.tw/pt/Emerald#ModifiersCalc)
-- [Safira](https://poe2db.tw/pt/Sapphire#ModifiersCalc)
+- [Esmeralda](https://poe2db.tw/br/Emerald#ModifiersCalc)
+- [Safira](https://poe2db.tw/br/Sapphire#ModifiersCalc)
 
 Para conseguir esses catalisadores, você precisa habilitar os respectivos pontos na [[Árvore de Gênese]] na categoria de Moedas:
 

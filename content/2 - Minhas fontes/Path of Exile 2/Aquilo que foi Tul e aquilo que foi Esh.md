@@ -15,11 +15,11 @@ Você vai enfrentar os dois chefes ao mesmo tempo, com os dois intercalando os a
 | Icone                                   | Nome                                                                    | Chance |
 | --------------------------------------- | ----------------------------------------------------------------------- | ------ |
 | ![[Bolsa do Lorde da Fenda.png\|50]]    | [[Bolsa do Lorde da Fenda]]                                             | 100%   |
-| ![[Amálgama do Lorde da Fenda.png\|50]] | [Amálgama do Lorde da Fenda](https://poe2db.tw/pt/Breachlord's_Amalgam) | ?%     |
-| ![[Fissura do Lorde da Fenda.png\|50]]  | [Fissura do Lorde da Fenda](https://poe2db.tw/pt/Breachlords_Rift)      | ?%     |
-| ![[Avalanche de Tul.png\|50]]           | [Avalanche de Tul](https://poe2db.tw/pt/Tuls_Avalanche)                 | ?%     |
-| ![[Proeza de Esh.png\|50]]              | [Proeza de Esh](https://poe2db.tw/pt/Eshs_Prowess)                      | ?%     |
-| ![[Nightfall.png\|50]]                  | [Ocaso Fortaleza Glacial](https://poe2db.tw/pt/Nightfall)               | ?%     |
+| ![[Amálgama do Lorde da Fenda.png\|50]] | [Amálgama do Lorde da Fenda](https://poe2db.tw/br/Breachlord's_Amalgam) | ?%     |
+| ![[Fissura do Lorde da Fenda.png\|50]]  | [Fissura do Lorde da Fenda](https://poe2db.tw/br/Breachlords_Rift)      | ?%     |
+| ![[Avalanche de Tul.png\|50]]           | [Avalanche de Tul](https://poe2db.tw/br/Tuls_Avalanche)                 | ?%     |
+| ![[Proeza de Esh.png\|50]]              | [Proeza de Esh](https://poe2db.tw/br/Eshs_Prowess)                      | ?%     |
+| ![[Nightfall.png\|50]]                  | [Ocaso Fortaleza Glacial](https://poe2db.tw/br/Nightfall)               | ?%     |
 Além disso, derrotá-los pela primeira vez desbloqueará 2 pontos na [[Árvore de Gênese]] para Anéis, Cintos, Amuletos e Moedas.
 
 [Drops coletados da Wiki](https://www.poe2wiki.net/wiki/It_That_Was_Tul).

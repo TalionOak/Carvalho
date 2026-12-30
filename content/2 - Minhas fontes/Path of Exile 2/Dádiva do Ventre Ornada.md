@@ -13,10 +13,10 @@ Tags: [[Path of Exile 2]], [[Mecânicas do Atlas]], [[Fenda]]
 
 |              Icone               | Nome                                                       |                                     Implícito                                     |
 | :------------------------------: | :--------------------------------------------------------- | :-------------------------------------------------------------------------------: |
-| ![[Amuleto da Ausência.png\|50]] | [Amuleto da Ausência](https://poe2db.tw/pt/Absent_Amulet)  | [Habilidades que precisam de 100 em espírito](https://poe2db.tw/pt/Absent_Amulet) |
-| ![[Amuleto do Lamento.png\|50]]  | [Amuleto do Lamento](https://poe2db.tw/pt/Lament_Amulet)   | [Habilidades que precisam de 30 em espírito](https://poe2db.tw/pt/Lament_Amulet)  |
-| ![[Amuleto da Profecia.png\|50]] | [Amuleto da Profecia](https://poe2db.tw/pt/Portent_Amulet) | [Habilidades que precisam de 60 em espírito](https://poe2db.tw/pt/Portent_Amulet) |
-|  ![[Amuleto Corônide.png\|50]]   | [Amuleto Corônide](https://poe2db.tw/pt/Corona_Amulet)     |         Este item recebe bônus dos itens encaixados como se fosse um elmo         |
+| ![[Amuleto da Ausência.png\|50]] | [Amuleto da Ausência](https://poe2db.tw/br/Absent_Amulet)  | [Habilidades que precisam de 100 em espírito](https://poe2db.tw/br/Absent_Amulet) |
+| ![[Amuleto do Lamento.png\|50]]  | [Amuleto do Lamento](https://poe2db.tw/br/Lament_Amulet)   | [Habilidades que precisam de 30 em espírito](https://poe2db.tw/br/Lament_Amulet)  |
+| ![[Amuleto da Profecia.png\|50]] | [Amuleto da Profecia](https://poe2db.tw/br/Portent_Amulet) | [Habilidades que precisam de 60 em espírito](https://poe2db.tw/br/Portent_Amulet) |
+|  ![[Amuleto Corônide.png\|50]]   | [Amuleto Corônide](https://poe2db.tw/br/Corona_Amulet)     |         Este item recebe bônus dos itens encaixados como se fosse um elmo         |
 
 A única forma de conseguir esses amuletos é alocando os pontos em vermelho na [[Árvore de Gênese]] abaixo. 
 ![[Amuletos da Árvore de Gênese.png]]

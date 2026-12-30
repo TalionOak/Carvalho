@@ -15,46 +15,50 @@ Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]], [[Feiticeira]], [[Tempest
 
 - Versão PoBIn - https://pobb.in/sNVheEOeuZuC
 - Versão SolveDexile - https://app.solvedexile.com/b/thwksv7 - (Geralmente mais atualizado)
-# Conjunto de Armas
-
+# Requisitos Obrigatórios! 
+Deixar o conjunto de armas arrumado conforme abaixo:
 <span style="color:rgb(0, 176, 80)">2º Conjunto de armas</span>.
-- <span style="color:rgb(0, 176, 80)"></span>- ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/pt/Frost_Bomb);
-- ![[Tempestade de Fogo.png|20]][<span style="color:rgb(255, 192, 0)">Tempestade de Fogo </span>](https://poe2db.tw/pt/Firestorm) ;
-Restante é 1º conjunto de armas...
-Gemas espiritais não mexer;
+- <span style="color:rgb(0, 176, 80)"></span>![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/br/Frost_Bomb);
+- ![[Tempestade de Fogo.png|20]][<span style="color:rgb(255, 192, 0)">Tempestade de Fogo </span>](https://poe2db.tw/br/Firestorm) ;
+<span style="color:rgb(255, 0, 0)">Restante é SOMENTE 1º conjunto de armas...</span>
+<span style="color:rgb(255, 0, 0)">Gemas espiritais não mexer;</span>
+![[Pasted image 20261229184218.png|345]]
+
+- Ativar o ponto INFUSÃO DO PODER
+![[Pasted image 20261229184114.png|338]]
 
 Ativar a arma nos dois conjuntos de armas clicando com o botão direito do mouse
 ![[Pasted image 20261225224416.png|117]]
 
 ## ![[Cargas de Poder.png|30]] <span style="color:rgb(255, 0, 0)">ATENÇÃO!</span>
 <span style="color:rgb(255, 0, 0)">Se estiver gerando carga de poder com a Varinha na mão, você errou no conjunto de armas!</span>
-Você só deve ter ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240)">Carga de poder</span> para ativar o *buff* ![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/pt/Adonias_Ego) da varinha, se você continuar com  ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240)">Carga de poder</span> e o buff ativo simultaneamente, você vai ficar com resistências elementais negativas e vai morrer muito mais nos mapas!! Após ativar o ![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/pt/Adonias_Ego), você não deve ter ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240)">Cargas de Poder</span>!
+Você só deve ter ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240)">Carga de poder</span> para ativar o *buff* ![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/br/Adonias_Ego) da varinha, se você continuar com  ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240)">Carga de poder</span> e o buff ativo simultaneamente, você vai ficar com resistências elementais negativas e vai morrer muito mais nos mapas!! Após ativar o ![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/br/Adonias_Ego), você não deve ter ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240)">Cargas de Poder</span>!
 # Rotação do combo
 
-![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/pt/Adonias_Ego) :
-1. ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/pt/Frost_Bomb);
+![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/br/Adonias_Ego) :
+1. ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/br/Frost_Bomb);
 2. Coleta as Infusões;
-3. ![[Tempestade de Fogo.png|20]][<span style="color:rgb(255, 192, 0)">Tempestade de Fogo </span>](https://poe2db.tw/pt/Firestorm);
+3. ![[Tempestade de Fogo.png|20]][<span style="color:rgb(255, 192, 0)">Tempestade de Fogo </span>](https://poe2db.tw/br/Firestorm);
 4. Se você não ganhar o MÁXIMO de Cargas de Poder;
-	1.  ![[Tempestade de Fogo.png|20]][<span style="color:rgb(255, 192, 0)">Tempestade de Fogo </span>](https://poe2db.tw/pt/Firestorm) de novo. ![[Reminiscência da Tempestade.png|20]][<span style="color:rgb(255, 192, 0)">Reminiscência da Tempestade</span>](https://poe2db.tw/pt/Storms_Recollection) vai ativar te dando infusões extra;
-5. Usa ![[Centelha.png|20]][<span style="color:rgb(255, 192, 0)">Centelha</span>](https://poe2db.tw/pt/Spark) para trocar o Conjunto de Armas
+	1.  ![[Tempestade de Fogo.png|20]][<span style="color:rgb(255, 192, 0)">Tempestade de Fogo </span>](https://poe2db.tw/br/Firestorm) de novo. ![[Reminiscência da Tempestade.png|20]][<span style="color:rgb(255, 192, 0)">Reminiscência da Tempestade</span>](https://poe2db.tw/br/Storms_Recollection) vai ativar te dando infusões extra;
+5. Usa ![[Centelha.png|20]][<span style="color:rgb(255, 192, 0)">Centelha</span>](https://poe2db.tw/br/Spark) para trocar o Conjunto de Armas
 6. ![[Pináculo do Poder.png|20]]<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>
 - Esse *buff* deve durar 20 ~ 40 segundos, dependendo do investimento feito na build..
 ## No mapa
-1. ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/pt/Frost_Bomb) - Somente se faltar infusão.. pode acontecer até ficar mais forte;
-2. ![[Tormenta de Mana.png|20]][<span style="color:rgb(255, 192, 0)">Tormenta de Mana </span>](https://poe2db.tw/pt/Mana_Tempest);
-3. ![[Centelha.png|20]][<span style="color:rgb(255, 192, 0)">Centelha</span>](https://poe2db.tw/pt/Spark);
-- Se você tiver bastante infusões no momento, pode já resetar o ![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/pt/Adonias_Ego)
+1. ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/br/Frost_Bomb) - Somente se faltar infusão.. pode acontecer até ficar mais forte;
+2. ![[Tormenta de Mana.png|20]][<span style="color:rgb(255, 192, 0)">Tormenta de Mana </span>](https://poe2db.tw/br/Mana_Tempest);
+3. ![[Centelha.png|20]][<span style="color:rgb(255, 192, 0)">Centelha</span>](https://poe2db.tw/br/Spark);
+- Se você tiver bastante infusões no momento, pode já resetar o ![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/br/Adonias_Ego)
 ## No chefe
-1. ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/pt/Frost_Bomb) x1;
+1. ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/br/Frost_Bomb) x1;
 2. Boss pode ser acertado;
-3. ![[Tormenta de Mana.png|20]][<span style="color:rgb(255, 192, 0)">Tormenta de Mana </span>](https://poe2db.tw/pt/Mana_Tempest);
-4. ![[Centelha.png|20]][<span style="color:rgb(255, 192, 0)">Centelha</span>](https://poe2db.tw/pt/Spark);
+3. ![[Tormenta de Mana.png|20]][<span style="color:rgb(255, 192, 0)">Tormenta de Mana </span>](https://poe2db.tw/br/Mana_Tempest);
+4. ![[Centelha.png|20]][<span style="color:rgb(255, 192, 0)">Centelha</span>](https://poe2db.tw/br/Spark);
 5. Usa as Poções de Mana e Vida se estiver usando a variante de nível baixo;
 
 # Itens únicos interessantes
 
-|         ![[Sine Aequo.png\|100]]         | [Sine Aequo](https://poe2db.tw/pt/Sine_Aequo)<br><br>Luva que faz congelar os inimigos mais rápido (Cai mais cometa) e aumenta o dano contra inimigos congelados..                                                                                                                                                                                    |
+|         ![[Sine Aequo.png\|100]]         | [Sine Aequo](https://poe2db.tw/br/Sine_Aequo)<br><br>Luva que faz congelar os inimigos mais rápido (Cai mais cometa) e aumenta o dano contra inimigos congelados..                                                                                                                                                                                    |
 | :--------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | ![[Pasted image 20261207213639.png\|80]] | [Leopold's Applause](https://poe2db.tw/us/Leopolds_Applause)<br><br>Luva boa para remover a maldição elemental da build, menos 1 botão para apertar..                                                                                                                                                                                                 |
 | ![[Pasted image 20261217143005.png\|80]] | [Blueflame Bracers](https://poe2db.tw/us/Blueflame_Bracers)<br><br>Perfeita para começar o End Game até ficar com um dano de gelo legal.                                                                                                                                                                                                              |
@@ -62,7 +66,7 @@ Você só deve ter ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240
 | ![[Palma Orientadora dos Olhos.png\|97]] | [Palma Orientadora dos Olhos](https://poe2db.tw/br/Guiding_Palm_of_the_Eye)<br><br>Cetro perfeito até conseguir a chama sagrada.                                                                                                                                                                                                                      |
 |       ![[Sangue Mágico.png\|101]]        | [Sangue Mágico](https://br.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/EBbGoqdVu5)<br><br>Cinto muito bom para usar em qualquer versão da *build*.<br><br>Mas vai de como está os seus itens, você pode personalizar dependendo da sua necessidade.                                                                                         |
 |        ![[Caça-cabeças.png\|153]]        | [Caça-cabeças](https://br.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/op4BqzXkcl)<br><br>Cinto muito bom se você planeja fazer Mapas, ou qualquer conteúdo que tenha muito monstros raros como expedição por exemplo..<br><br>Lembre-se que ela perde os efeitos conforme passa o tempo, então não é um cinto ideal para enfrentar chefes.. |
-|     ![[Cintos de Invocação.png\|97]]     | [Cinto de Invocação](https://poe2db.tw/pt/Invoking_Belt)<br><br>Cinto muito bom no começo da liga, aumenta tremendamente o dano, principalmente se for pego com dano aumento apos usar um frasco. Você pode conseguir ele fazendo Fenda e usando a [[Dádiva do Ventre Listrada\|Arvore Gênese\|]] para criar cinto                                    |
+|     ![[Cintos de Invocação.png\|97]]     | [Cinto de Invocação](https://poe2db.tw/br/Invoking_Belt)<br><br>Cinto muito bom no começo da liga, aumenta tremendamente o dano, principalmente se for pego com dano aumento apos usar um frasco. Você pode conseguir ele fazendo Fenda e usando a [[Dádiva do Ventre Listrada\|Arvore Gênese\|]] para criar cinto                                    |
 
 # Perguntas Frequentes
 ### Regex Campanha
@@ -106,19 +110,21 @@ Em todas elas você precisa colocar +1 nível de magia e +7% de dano adicional d
  4. Peitoral +50 Espírito
  5. Chama Sagrada com +50% de dano adicional de fogo
  6. [Kulemak](https://br.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACo2QzUrEMBSFX2U46yBp2vzuBpcuXcogmTYDwTQtTSpK6dO48EHmxSTqoKBF1_c7h3O_BSnbPCeYBcOY_RBhkFw7T_YYHFaCaHsHg-shpjz58-v5Zdh1bnczB9fbBxDk57EAtz667Hb7o0_JBpD34gRzt1yIdphjBsHJh-ymj5PvYOCexuBbn69K5L5mUlW1kLrBSn4naMWF0FTwLYJxypVquJZYDwSPNsyuvNj7CFOtJfXHCsYkZzXTHF_xlaDzqYjpYE42JLc1sJZSKUW12krnaXZl2acaGzv8Y1SlhaQNbajeVCMY55WqK4Vv9RfzPzwc1jeVuH_OAQIAAA) com cargas máximas e dano adicional
- 7. Sine Aequo -> Luva Única
- 8. Craft cinto Invocação com dano mágico aumentado ao usar um frasco -> Fenda Arvore gênese
- 9. Lavianga -> Frasco de mana única (Veja se você precisa de mana ainda, caso contrario usa a pot mágica mesmo)
- 10. Anel ok com bastante dano elemental e velocidade de conjuração
- 11. Bota ok com bastante de velocidade de movimento, escudo e resistência elemental
- 12. Craft do Amuleto com Invocação Elemental e +4 de magia
- 13. Instilar [Domínio no Amuleto](https://poe2db.tw/br/Dominion) no amuleto.
- 14. Craft do Elmo com bastante escudo de energia e Efeito da Furia Arcana
- 15. Craft do Peitoral com bastante escudo de energia, espirito e Efeito reduzido das maldições
- 16. Craft do Anel com dano mágico e velocidade de conjuração
- 17. Craft da luva com dano de projeteis e ganha furia arcana ao causar critico
- 18. Craft da bota com duração das habilidades, velocidade de movimento e resistência elemental
- 19. Chama sagrada com +70% de dano adicional de fogo
+ 7. Comprar um [Coração da Fonte](https://br.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACp2Q3UrEMBSEX2WZ6yBt0vzervgSUiS2WQi0SWlSUUqexgsfZF9MwqJ4YRG8PfPNnDNnR8o2bwlmR1yyjwEGyQ3bap8nh0IQ7OxgcI6rvX5c3-NptKeHGLIDQX5bqnbv7Wxvk5qWYB73L82GEQQXP2W33gQ_wsC9LpMffL6rhifKG65Ux7VEIb8SjErVMiF1h9JX5o_EVjSdZIILBYIXO20OZi8Eo0-12AhzsVNyB9skk7pRgor_mBnnQtFOt_qoDFW6bVVHtTqsy6RUSjWV6L__PMQt5B8nYfYBhpbSl08qPFIlyAEAAA).
+ 8. Sine Aequo -> Luva Única
+ 9. Craft cinto Invocação com dano mágico aumentado ao usar um frasco -> Fenda Arvore gênese
+ 10. Lavianga -> Frasco de mana única (Veja se você precisa de mana ainda, caso contrario usa a pot mágica mesmo)
+ 11. Anel ok com bastante dano elemental e velocidade de conjuração
+ 12. Bota ok com bastante de velocidade de movimento, escudo e resistência elemental
+ 13. Craft do Amuleto com Invocação Elemental e +4 de magia -> Fenda Arvore gênese
+ 14. Instilar [Domínio no Amuleto](https://poe2db.tw/br/Dominion) no amuleto.
+ 15. Craft do Elmo com bastante escudo de energia e Efeito da Furia Arcana
+ 16. Craft do Peitoral com bastante escudo de energia, espirito e Efeito reduzido das maldições
+ 17. Comprar uma [Exigência do soberano paliado](https://br.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACoWQQWrDMBREr2JmLYoUx7GsdbsPZFlC-bHV8kGWjC2XFFuH6TbXyMWCWlq6aOl63jyYWTBFivMEsyAMkYOHwWTbeaSTs0gCnnoLg4czv1wvvmUqulAcwsmO5EOxv7477gIE4tuQuXumnny0EB_mCeZx-crIdxB4Zhft-BlwBwN7Hhy3HO9y4anUlaybWjebtZRI4ldoU21VpXWt5ap2SMeM_eNVeldLqZptuSr1l_cnlL3fs9ow-wiBV3KzzWf17GFUSsd0A7lItydDAQAA).
+ 18. Craft do Anel com dano mágico e velocidade de conjuração
+ 19. Craft da luva com dano de projeteis e ganha furia arcana ao causar critico
+ 20. Craft da bota com duração das habilidades, velocidade de movimento e resistência elemental
+ 21. Chama sagrada com +70% de dano adicional de fogo
 # Avisos
 #### Fui para inoculação do caos e não está saindo cometa, o que pode ser?
 <span style="color:rgb(223, 99, 17)">Resposta</span>: Você removeu todos os pontos de dano da build, volta para a versão anterior ou coloque mais pontos para conseguir gerar energia no CoA e fazer soltar cometa.
@@ -139,7 +145,7 @@ Clique na no ícone onde está a sua Adonia equipada com o botão esquerdo do mo
 Se mesmo assim ainda não está ativando, provavelmente você errou no conjunto de armas.
 Se mesmo assim não está ativando, você pegou uma Adonia que está bugada, compre outra para ver se resolve..
 #### Não consigo colocar o Legado de Adonia na Adonia, o que pode ser?
-<span style="color:rgb(223, 99, 17)">Resposta</span>: Você precisa colocar o Legado em uma Varinha de Drenagem e depois usar Orbe da Chance para ela virar uma Adonia.. você pode usar um presságio da chance para ter 100% de chance de sucesso.
+<span style="color:rgb(223, 99, 17)">Resposta</span>: Você precisa colocar o [Legado](https://br.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACjWMMQrAIBAEvxK29gV2KdLlB8HiEi8iiIqeRRD_HiKkmmKG6ahC0ip0R8riU4RG5asVOgNjKMiTGRo7O7JpsbxsbmK1KXqCmoMKffQ_pWihcPsgXD5hhhkvjqzbbGgAAAA) em uma Varinha de Drenagem e depois usar Orbe da Chance para ela virar uma Adonia.. você pode usar um presságio da chance para ter 100% de chance de sucesso.
 # [[Craftings|Como ´Craftar´ os itens da build]]
 ## Outras versões 0.5
 - Nível 65 - Barata - [Maxroll](https://maxroll.gg/poe2/pob/ebl1m20t) - [PobIn](https://pobb.in/t-7jJ8srC-ze) - [PoENinja](https://poe.ninja/poe2/pob/2627a) - [PoE2DB](https://poe2db.tw/pob/B89ehoiXw6)

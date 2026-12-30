@@ -28,4 +28,4 @@ na árvore de habilidades passivas, serão destacadas quaisquer habilidades pass
 ![[Pasted image 20261022215908.png|359]]
 ![[Pasted image 20261022215920.png|358]]
 
-[Certas combinações de emoções líquidas podem alocar passivas não encontradas na árvore passiva.](https://poe2db.tw/pt/Liquid_Emotions#Emo%C3%A7%C3%B5esL%C3%ADquidasOnlyPassives)
+[Certas combinações de emoções líquidas podem alocar passivas não encontradas na árvore passiva.](https://poe2db.tw/br/Liquid_Emotions#Emo%C3%A7%C3%B5esL%C3%ADquidasOnlyPassives)

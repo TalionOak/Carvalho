@@ -1,4 +1,3 @@
-# Safira - Dano Elemental com Escudo
 ```
 "^esc.* e.* max" 
 ```

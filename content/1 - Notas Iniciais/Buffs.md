@@ -17,7 +17,7 @@
 - [<span style="color:rgb(255, 255, 0)">Infernoclasp</span>](https://poe2db.tw/us/Infernoclasp).
 - [Keelhaul](https://poe2db.tw/us/Keelhaul).
 - [Kingsguard](https://poe2db.tw/us/Kingsguard);
-- [Lifesprig](https://poe2db.tw/pt/Lifesprig).
+- [Lifesprig](https://poe2db.tw/br/Lifesprig).
 - [Ligurium Talisman](https://poe2db.tw/us/Ligurium_Talisman).
 - [Nebuloch](https://poe2db.tw/us/Nebuloch).
 - [Nightscale](https://poe2db.tw/us/Nightscale).
@@ -49,12 +49,12 @@
 - [Coward's Legacy](https://poe2db.tw/us/Cowards_Legacy)
 - [Doedre's Tenure](https://poe2db.tw/us/Doedres_Tenure).
 - [Doryani's Prototype](https://poe2db.tw/us/Doryanis_Prototype).
-- [Enfolding Dawn](https://poe2db.tw/pt/Enfolding_Dawn).
-- [Ezomyte Peak](https://poe2db.tw/pt/Ezomyte_Peak).
-- [Foxshade](https://poe2db.tw/pt/Foxshade).
-- [Glowswarm](https://poe2db.tw/pt/Glowswarm).
-- [Headhunter](https://poe2db.tw/pt/Headhunter).
-- [Irongrasp](https://poe2db.tw/pt/Irongrasp).
+- [Enfolding Dawn](https://poe2db.tw/br/Enfolding_Dawn).
+- [Ezomyte Peak](https://poe2db.tw/br/Ezomyte_Peak).
+- [Foxshade](https://poe2db.tw/br/Foxshade).
+- [Glowswarm](https://poe2db.tw/br/Glowswarm).
+- [Headhunter](https://poe2db.tw/br/Headhunter).
+- [Irongrasp](https://poe2db.tw/br/Irongrasp).
 - [Keeper of the Arc](https://poe2db.tw/us/Keeper_of_the_Arc).
 - [Killjoy](https://poe2db.tw/us/Killjoy).
 - [Legionstride](https://poe2db.tw/us/Legionstride).

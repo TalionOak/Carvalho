@@ -9,10 +9,10 @@ Profundezas Abissais é uma área secundária que pode surgir ocasionalmente em 
 
 | Icone                                    | Item                                                         |
 | ---------------------------------------- | ------------------------------------------------------------ |
-| ![[Pasted image 20261031235857.png\|38]] | [Vingança de Tecrod](https://poe2db.tw/pt/Tecrods_Revenge)   |
-| ![[Pasted image 20261101000702.png\|36]] | [Dízimo de Amanamu](https://poe2db.tw/pt/Amanamus_Tithe)     |
-| ![[Pasted image 20261101000741.png\|34]] | [Domínio de Kulemak](https://poe2db.tw/pt/Kulemaks_Dominion) |
-| ![[Pasted image 20261101000813.png\|36]] | [Coleira de Kurgal](https://poe2db.tw/pt/Kurgals_Leash)      |
+| ![[Pasted image 20261031235857.png\|38]] | [Vingança de Tecrod](https://poe2db.tw/br/Tecrods_Revenge)   |
+| ![[Pasted image 20261101000702.png\|36]] | [Dízimo de Amanamu](https://poe2db.tw/br/Amanamus_Tithe)     |
+| ![[Pasted image 20261101000741.png\|34]] | [Domínio de Kulemak](https://poe2db.tw/br/Kulemaks_Dominion) |
+| ![[Pasted image 20261101000813.png\|36]] | [Coleira de Kurgal](https://poe2db.tw/br/Kurgals_Leash)      |
 # Chefe das Profundezas Abissais
 Ocasionalmente, em vez de uma área de nível 79+ das Profundezas Abissais, pode haver uma versão das Profundezas Abissais com uma arena de chefe no final.
 

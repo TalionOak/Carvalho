@@ -3,7 +3,7 @@ Tags: [[Path of Exile 2]], [[Mecânicas do Atlas]], [[Fenda]]
 
 ---
 # Sangue de Colmeia
-Sangue da Colmeia é um recurso obtido ao fazer [[Fenda Instável]], [[Colmeia da Fenda]] e [[Fortaleza da Colmeia]] . Ele é usado junto com [Dádivas do Ventre](https://poe2db.tw/pt/Wombgifts) na Árvore da Gênese para gerar itens.
+Sangue da Colmeia é um recurso obtido ao fazer [[Fenda Instável]], [[Colmeia da Fenda]] e [[Fortaleza da Colmeia]] . Ele é usado junto com [Dádivas do Ventre](https://poe2db.tw/br/Wombgifts) na Árvore da Gênese para gerar itens.
 ![[Pasted image 20261020030440.png]]
 
 A quantidade de Sangue da Colmeia é obtido com base no número de monstros da Fenda mortos.

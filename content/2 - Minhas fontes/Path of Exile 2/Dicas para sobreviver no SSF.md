@@ -4,7 +4,7 @@ Tags: [[Path of Exile 2]]
 ---
 # Dicas para sobreviver no SSF
 
-1. Use a Ange e abuse do [PoE2DB](https://poe2db.tw/pt/Modifiers).
+1. Use a Ange e abuse do [PoE2DB](https://poe2db.tw/br/Modifiers).
 2. Farrow gera todas as runas azul e roxa
 3. Use as runas Kalguuranas
 4. Use as novas Ligas da Expedição

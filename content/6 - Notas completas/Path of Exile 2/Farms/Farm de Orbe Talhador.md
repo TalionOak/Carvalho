@@ -8,7 +8,7 @@ Tags: [[Path of Exile 2]], [[Farm]]
 
 # Estratégia do Farm
 
-A única forma de conseguir ![[Orbe talhador.png|28]][<span style="color:rgb(0, 176, 80)">Orbe Talhador</span>](https://poe2db.tw/pt/Fracturing_Orb) é indo em <span style="color:rgb(223, 99, 17)">mapas purificados</span> e eliminando <span style="color:rgb(223, 99, 17)">monstros purificados</span>.
+A única forma de conseguir ![[Orbe talhador.png|28]][<span style="color:rgb(0, 176, 80)">Orbe Talhador</span>](https://poe2db.tw/br/Fracturing_Orb) é indo em <span style="color:rgb(223, 99, 17)">mapas purificados</span> e eliminando <span style="color:rgb(223, 99, 17)">monstros purificados</span>.
 
 Para purificar uma região, você precisa matar o chefe da corrupção em um Nexus Corrompido:
 
@@ -18,7 +18,7 @@ Logo após fazer isso, todos os mapas corrompidos em sua volta, devem ficar puri
 
 ![[Pasted image 20261005160801.png|416]]
 
-A ideia do Farm é focar em tudo que aumente a nossa chance de conseguir ![[Orbe talhador.png|30]][<span style="color:rgb(0, 176, 80)">Orbe Talhador</span>](https://poe2db.tw/pt/Fracturing_Orb). Então vamos usar os Círculos de Invocação e aumentar bastante a raridade dos monstros para ter o máximo de monstros purificados raros.
+A ideia do Farm é focar em tudo que aumente a nossa chance de conseguir ![[Orbe talhador.png|30]][<span style="color:rgb(0, 176, 80)">Orbe Talhador</span>](https://poe2db.tw/br/Fracturing_Orb). Então vamos usar os Círculos de Invocação e aumentar bastante a raridade dos monstros para ter o máximo de monstros purificados raros.
 
 # 🌳Habilidades do Atlas
 
@@ -54,7 +54,7 @@ Depois use nos seus mapas um ![[Orbe do Caos.png|20]]<span style="color:rgb(0, 1
 
 Finalize com ![[Orbe Exaltado.png|25]] <span style="color:rgb(0, 176, 80)">Orbe Exaltado</span>.
 
-Use a ![[Cabeça do Rei.png|40]]<span style="color:rgb(255, 192, 0)">Cabeça do Rei</span> nos mapas purificados! A ideia é você puxar os chefes dos Círculos de Invocação para conseguir matar os chefes múltiplas vezes, assim aumentando a nossas chances de conseguir ![[Orbe talhador.png|30]][<span style="color:rgb(0, 176, 80)">Orbe Talhador</span>](https://poe2db.tw/pt/Fracturing_Orb).
+Use a ![[Cabeça do Rei.png|40]]<span style="color:rgb(255, 192, 0)">Cabeça do Rei</span> nos mapas purificados! A ideia é você puxar os chefes dos Círculos de Invocação para conseguir matar os chefes múltiplas vezes, assim aumentando a nossas chances de conseguir ![[Orbe talhador.png|30]][<span style="color:rgb(0, 176, 80)">Orbe Talhador</span>](https://poe2db.tw/br/Fracturing_Orb).
 
 > [!tip]-  ![[Cabeça do Rei.png|20]]<span style="color:rgb(255, 192, 0)">Cabeça do Rei</span>
 > Para usar esse item, você precisa ir até [[Caer Tarth]] no End Game! 
@@ -94,7 +94,7 @@ Por causa da Inscrições Antigas, você precisa usar mapas diferentes, caso con
 
 # Observação
 
-Se você encontrar um Furor Confinado ou transformar um monstro purificado em chefe, é garantido conseguir um ![[Orbe talhador.png|30]][<span style="color:rgb(0, 176, 80)">Orbe Talhador</span>](https://poe2db.tw/pt/Fracturing_Orb).
+Se você encontrar um Furor Confinado ou transformar um monstro purificado em chefe, é garantido conseguir um ![[Orbe talhador.png|30]][<span style="color:rgb(0, 176, 80)">Orbe Talhador</span>](https://poe2db.tw/br/Fracturing_Orb).
 
 ![[{16139CFF-D7F9-42D4-9ED6-00752430F9A5}.png|314]]
 

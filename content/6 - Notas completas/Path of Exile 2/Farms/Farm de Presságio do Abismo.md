@@ -33,7 +33,7 @@ O modificador <span style="color:rgb(0, 176, 80)">Vazio de Amanamu</span> só ap
 | ![[Senhor do Fosso.png\|40]]     | Equilíbrio de Poder | 1   | Amanamu                                                                                |
 | ![[Senhor do Fosso.png\|40]]     | Tesouros Malignos   | 2   | Presságios                                                                             |
 
-Os pontos do exilado renegado é bom para conseguir ![[Anexos/Coração da Fonte.png|20]][<span style="color:rgb(0, 176, 80)">Corações da Fonte</span>](https://poe2db.tw/pt/Heart_of_the_Well)
+Os pontos do exilado renegado é bom para conseguir ![[Anexos/Coração da Fonte.png|20]][<span style="color:rgb(0, 176, 80)">Corações da Fonte</span>](https://poe2db.tw/br/Heart_of_the_Well)
 
 # ![[Pedra-guia.png|40]] Mapas
 

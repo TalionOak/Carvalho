@@ -28,21 +28,21 @@ Maxroll e mobalytics não é atualizado ao vivo!
 > O gerenciador de Build da GGG ainda está em fase Beta, por isso não é possível usar no console ainda.. no futuro deve ser possível usar no console igual o filtro de itens..
 # Guia de Leveling
 ## Nível 1 ao nível 5
-Conjure ![[Pasted image 20260531120802.png|20]][<span style="color:rgb(255, 192, 0)">Contagio</span>](https://poe2db.tw/pt/Contagion) nos monstros para matar ele com ![[Pasted image 20260531120951.png|20]][<span style="color:rgb(255, 192, 0)">Faísca</span>](https://poe2db.tw/pt/Spark) para espalhar mais ainda o ![[Pasted image 20260531120802.png|20]][<span style="color:rgb(255, 192, 0)">contagiar</span>](https://poe2db.tw/pt/Contagion).
+Conjure ![[Pasted image 20260531120802.png|20]][<span style="color:rgb(255, 192, 0)">Contagio</span>](https://poe2db.tw/br/Contagion) nos monstros para matar ele com ![[Pasted image 20260531120951.png|20]][<span style="color:rgb(255, 192, 0)">Faísca</span>](https://poe2db.tw/br/Spark) para espalhar mais ainda o ![[Pasted image 20260531120802.png|20]][<span style="color:rgb(255, 192, 0)">contagiar</span>](https://poe2db.tw/br/Contagion).
 
-Nos chefes, você começa com ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/pt/Frost_Bomb) e muda para o <span style="color:rgb(255, 192, 0)">ataque básico do cajado</span> se você tiver um cajado com nível bom ( Ou usa ![[Pasted image 20260531120951.png|20]][<span style="color:rgb(255, 192, 0)">Faísca</span>](https://poe2db.tw/pt/Spark) se estiver mais forte)
+Nos chefes, você começa com ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/br/Frost_Bomb) e muda para o <span style="color:rgb(255, 192, 0)">ataque básico do cajado</span> se você tiver um cajado com nível bom ( Ou usa ![[Pasted image 20260531120951.png|20]][<span style="color:rgb(255, 192, 0)">Faísca</span>](https://poe2db.tw/br/Spark) se estiver mais forte)
 ## Nível 6 ao nível 22 para mapas
 
-Coloque <span style="color:rgb(0, 112, 192)">Desencadeamento</span> no ![[Pasted image 20260531120802.png|20]][<span style="color:rgb(255, 192, 0)">Contagio</span>](https://poe2db.tw/pt/Contagion) , e só conjure ele ao acertar algum inimigo com ![[Pasted image 20260601123628.png|20]][<span style="color:rgb(255, 192, 0)">Dreno de Essência</span>](https://poe2db.tw/pt/Essence_Drain). Assim você garante que vai acertar o Contagio no mesmo alvo do Dreno..
+Coloque <span style="color:rgb(0, 112, 192)">Desencadeamento</span> no ![[Pasted image 20260531120802.png|20]][<span style="color:rgb(255, 192, 0)">Contagio</span>](https://poe2db.tw/br/Contagion) , e só conjure ele ao acertar algum inimigo com ![[Pasted image 20260601123628.png|20]][<span style="color:rgb(255, 192, 0)">Dreno de Essência</span>](https://poe2db.tw/br/Essence_Drain). Assim você garante que vai acertar o Contagio no mesmo alvo do Dreno..
 
-Se quiser, pode colocar <span style="color:rgb(0, 112, 192)">Propagação I</span> no ![[Pasted image 20260601123628.png|20]][<span style="color:rgb(255, 192, 0)">Dreno de Essência</span>](https://poe2db.tw/pt/Essence_Drain).
+Se quiser, pode colocar <span style="color:rgb(0, 112, 192)">Propagação I</span> no ![[Pasted image 20260601123628.png|20]][<span style="color:rgb(255, 192, 0)">Dreno de Essência</span>](https://poe2db.tw/br/Essence_Drain).
 
 ## Nível 14 ao nível 22 para chefes
 Aqui você derrete os chefes, faça o seguinte combo:
-1. ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/pt/Frost_Bomb)
-2. ![[Pasted image 20260601123830.png|20]][<span style="color:rgb(255, 192, 0)">Orbe Trovejante</span>](https://poe2db.tw/pt/Orb_of_Storms)
-3. ![[Pasted image 20260601123907.png|20]][<span style="color:rgb(255, 192, 0)">Fuzilamento Abrasador</span>](https://poe2db.tw/pt/Ember_Fusillade)- 7 Vezes
-4. Repete o combo, ignorando a  ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/pt/Frost_Bomb) se estiver em tempo de recarga..
+1. ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/br/Frost_Bomb)
+2. ![[Pasted image 20260601123830.png|20]][<span style="color:rgb(255, 192, 0)">Orbe Trovejante</span>](https://poe2db.tw/br/Orb_of_Storms)
+3. ![[Pasted image 20260601123907.png|20]][<span style="color:rgb(255, 192, 0)">Fuzilamento Abrasador</span>](https://poe2db.tw/br/Ember_Fusillade)- 7 Vezes
+4. Repete o combo, ignorando a  ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/br/Frost_Bomb) se estiver em tempo de recarga..
 
 >[!tip]- Veja o combo ao vivo..
 > https://www.youtube.com/watch?v=7FnnGW8LcGM&t=20292s
@@ -50,7 +50,7 @@ Aqui você derrete os chefes, faça o seguinte combo:
 ## Nível 22+
 
 Faça a provação e libere a sua Ascenção escolhendo Discípula de Varashta.
-Troque os pontos de dano mágico da arvore de passivas para dano de lacaio, e libere as outras habilidades como ![[Pasted image 20260601124213.png|20]][<span style="color:rgb(255, 192, 0)">Tempestade Relampejante</span>](https://poe2db.tw/pt/Thunderstorm) e ![[Pasted image 20260601124246.png|20]][<span style="color:rgb(255, 192, 0)">Bote</span>](https://poe2db.tw/pt/Pounce). Remove as outras habilidade, agr você só joga com os lacaios da ascensão da feiticeira.
+Troque os pontos de dano mágico da arvore de passivas para dano de lacaio, e libere as outras habilidades como ![[Pasted image 20260601124213.png|20]][<span style="color:rgb(255, 192, 0)">Tempestade Relampejante</span>](https://poe2db.tw/br/Thunderstorm) e ![[Pasted image 20260601124246.png|20]][<span style="color:rgb(255, 192, 0)">Bote</span>](https://poe2db.tw/br/Pounce). Remove as outras habilidade, agr você só joga com os lacaios da ascensão da feiticeira.
 
 Sempre volte na cidade ao subir de nível para ver se tem itens bons para a build, principalmente o elmo e o cetro! Se conseguir um cetro com +2 de nível de lacaio no ato 3, você já garantiu o end game até os mapas t10..
 
@@ -67,13 +67,13 @@ Clique em Seguir o filtro aqui: https://www.pathofexile.com/account/view-profile
 # Itens Únicos interessantes
 ### Abissotimbral
 - Muito boa para usar no SSF, farmar ritual até conseguir ela, depois tentar fazer um craft com um [Focus](https://br.pathofexile.com/trade2/search/poe2/Runes%20of%20Aldur/Kg03k6yh5) e pegar o +2 de lacaios na parte do sufixo..
-[![[Pasted image 20260603205647.png|100]]](https://poe2db.tw/pt/Trenchtimbre)
+[![[Pasted image 20260603205647.png|100]]](https://poe2db.tw/br/Trenchtimbre)
 
 ### Moldamar
 - Muito bom para usar no SSF, mas deve ser um pouco difícil de conseguir isso de primeira. No futuro você troca por um peitoral com mais resistências, espirito e escudo de energia..
   
   Ponto bom é que você pode farmar isso no ritual e corromper ate ficar interessante..
-[![[Pasted image 20260603205704.png|100]]](https://poe2db.tw/pt/Waveshaper)
+[![[Pasted image 20260603205704.png|100]]](https://poe2db.tw/br/Waveshaper)
 
 # Compre os itens aqui!
 ![[Discípula de Varashta - Kelari e Ruzhan Itens.canvas]]

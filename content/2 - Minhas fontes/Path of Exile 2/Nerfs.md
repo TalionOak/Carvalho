@@ -13,12 +13,12 @@
 - [Atziri's Contempt](https://poe2db.tw/us/Atziris_Contempt).
 - [Cadiro's Gambit](https://poe2db.tw/us/Cadiros_Gambit).
 - [Decree of Loyalty](https://poe2db.tw/us/Decree_of_Loyalty).
-- [Empire's Grasp](https://poe2db.tw/pt/Empires_Grasp).
-- [Fury of the King](https://poe2db.tw/pt/Fury_of_the_King).
+- [Empire's Grasp](https://poe2db.tw/br/Empires_Grasp).
+- [Fury of the King](https://poe2db.tw/br/Fury_of_the_King).
 - [<span style="color:rgb(255, 0, 0)">Sacred Flame</span>](https://poe2db.tw/us/Sacred_Flame).
-- [<span style="color:rgb(255, 0, 0)">Guiding Palm of the Eye</span>](https://poe2db.tw/pt/Guiding_Palm_of_the_Eye).
-- [<span style="color:rgb(255, 0, 0)">Guiding Palm of the Heart</span>](https://poe2db.tw/pt/Guiding_Palm_of_the_Heart).
-- [<span style="color:rgb(255, 0, 0)">Guiding Palm of the Mind</span>](https://poe2db.tw/pt/Guiding_Palm_of_the_Mind).
+- [<span style="color:rgb(255, 0, 0)">Guiding Palm of the Eye</span>](https://poe2db.tw/br/Guiding_Palm_of_the_Eye).
+- [<span style="color:rgb(255, 0, 0)">Guiding Palm of the Heart</span>](https://poe2db.tw/br/Guiding_Palm_of_the_Heart).
+- [<span style="color:rgb(255, 0, 0)">Guiding Palm of the Mind</span>](https://poe2db.tw/br/Guiding_Palm_of_the_Mind).
 - [<span style="color:rgb(255, 0, 0)">Palm of the Dreamer</span>](https://poe2db.tw/us/Palm_of_the_Dreamer).
 - [<span style="color:rgb(255, 0, 0)">The Taming</span>](https://poe2db.tw/us/The_Taming).
 - [Immaculate Adherence](https://poe2db.tw/Immaculate_Adherence).

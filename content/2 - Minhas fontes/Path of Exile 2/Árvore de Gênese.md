@@ -10,7 +10,7 @@ A Árvore de Gênese é um tipo de mecânica de Craft localizada no [[Monastéri
 Árvore de Gênese por dentro:
 ![[Árvore de Gênese por dentro.png|619]]
 
-A criação de itens com a Árvore de Gênese requer dois componentes: [[Sangue de Colmeia]], que é obtido automaticamente ao final de encontros na [[Fenda]], com base nos monstros da [[Fenda]] mortos; e uma [Dádiva do Ventre](https://poe2db.tw/pt/Wombgifts), que pode ser obtido ao final de encontros na [[Fenda]] ou encontrado em baús da [[Fenda]] nas [[Fortaleza da Colmeia]].
+A criação de itens com a Árvore de Gênese requer dois componentes: [[Sangue de Colmeia]], que é obtido automaticamente ao final de encontros na [[Fenda]], com base nos monstros da [[Fenda]] mortos; e uma [Dádiva do Ventre](https://poe2db.tw/br/Wombgifts), que pode ser obtido ao final de encontros na [[Fenda]] ou encontrado em baús da [[Fenda]] nas [[Fortaleza da Colmeia]].
 
 A Árvore da Gênese possui quatro "ventres" diferentes, cada um correspondendo a um tipo de recompensa diferente: moeda, [[Dádiva do Ventre Sinete|anel]], [[Dádiva do Ventre Ornada|amuleto]], [[Dádiva do Ventre Listrada|cinto]]; além de um quinto ventre sem árvore para criação da ![[Pedra de Fenda.png|29]] Pedra de Fenda.
 

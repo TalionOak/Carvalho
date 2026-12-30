@@ -16,4 +16,4 @@ Por ser considerado uma Essência perfeita, você pode combinar com os <span sty
 > [!warning]- Cuidado!
 >Funciona igual uma essência perfeita, <span style="color:rgb(255, 0, 0)">removendo um modificado aleatórior</span> para <span style="color:rgb(0, 176, 80)">adicionar um novo garantido</span>. Lembre-se que você só pode ter 1 modificador garantido por equipamento.
 ##  Marca do Lorde Abissal
-[Profanar](https://poe2db.tw/pt/Desecrated_Modifiers) um item com o modificador Marca do Lorde Abissal sempre remove esse modificador, substituindo-o por um modificador profanado oculto que precisa ser revelado no [[Poço das Almas]].
+[Profanar](https://poe2db.tw/br/Desecrated_Modifiers) um item com o modificador Marca do Lorde Abissal sempre remove esse modificador, substituindo-o por um modificador profanado oculto que precisa ser revelado no [[Poço das Almas]].

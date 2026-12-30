@@ -8,15 +8,15 @@ O Simulacro é um desafio de 7 ondas onde você enfrenta monstros do Delírio co
 
 | Icone                                    | Nome                                                                               | Chance |
 | ---------------------------------------- | ---------------------------------------------------------------------------------- | ------ |
-| ![[Pasted image 20261031211210.png\|48]] | [Assailum Elmo Fechado](https://poe2db.tw/pt/Assailum)                             | 43%    |
-| ![[Pasted image 20261031211246.png\|43]] | [Perfídia Armadura do Cavaleiro](https://poe2db.tw/pt/Perfidy)                     | 33%    |
-| ![[Pasted image 20261031211346.png\|22]] | [Horizonte Colapsado Bastão da Serpe](https://poe2db.tw/pt/Collapsing_Horizon)     | 10%    |
-| ![[Pasted image 20261031211504.png\|35]] | [Turbilhão Ardente Frasco de Mana Supremo](https://poe2db.tw/pt/Melting_Maelstrom) | 4%     |
-| ![[Pasted image 20261031211602.png\|48]] | [Gritortura Amuleto Estelar](https://poe2db.tw/pt/Strugglescream)                  | 2%     |
-| ![[Pasted image 20261031211620.png\|43]] | [Megalomaníaco Diamante](https://poe2db.tw/pt/Megalomaniac)                        | 3%     |
-| ![[Pasted image 20261031211651.png\|39]] | [Vozes Safira](https://poe2db.tw/pt/Voices)                                        | ~1%    |
-| ![[Pasted image 20261031211734.png\|36]] | [Chave do Relicário de Tangmazu](https://poe2db.tw/pt/Tangmazus_Reliquary_Key)     | <1%    |
-| ![[Reflexo do Corvo.png\|40]]            | [Reflexão do Corvo](https://poe2db.tw/pt/Ravens_Reflection)                        | 80%    |
+| ![[Pasted image 20261031211210.png\|48]] | [Assailum Elmo Fechado](https://poe2db.tw/br/Assailum)                             | 43%    |
+| ![[Pasted image 20261031211246.png\|43]] | [Perfídia Armadura do Cavaleiro](https://poe2db.tw/br/Perfidy)                     | 33%    |
+| ![[Pasted image 20261031211346.png\|22]] | [Horizonte Colapsado Bastão da Serpe](https://poe2db.tw/br/Collapsing_Horizon)     | 10%    |
+| ![[Pasted image 20261031211504.png\|35]] | [Turbilhão Ardente Frasco de Mana Supremo](https://poe2db.tw/br/Melting_Maelstrom) | 4%     |
+| ![[Pasted image 20261031211602.png\|48]] | [Gritortura Amuleto Estelar](https://poe2db.tw/br/Strugglescream)                  | 2%     |
+| ![[Pasted image 20261031211620.png\|43]] | [Megalomaníaco Diamante](https://poe2db.tw/br/Megalomaniac)                        | 3%     |
+| ![[Pasted image 20261031211651.png\|39]] | [Vozes Safira](https://poe2db.tw/br/Voices)                                        | ~1%    |
+| ![[Pasted image 20261031211734.png\|36]] | [Chave do Relicário de Tangmazu](https://poe2db.tw/br/Tangmazus_Reliquary_Key)     | <1%    |
+| ![[Reflexo do Corvo.png\|40]]            | [Reflexão do Corvo](https://poe2db.tw/br/Ravens_Reflection)                        | 80%    |
 
 [Drops coletados da Wiki](https://www.poe2wiki.net/wiki/Simulacrum).
 
