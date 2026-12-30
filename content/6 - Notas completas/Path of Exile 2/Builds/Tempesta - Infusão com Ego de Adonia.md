@@ -86,7 +86,7 @@ A build funciona envolta de <span style="color:rgb(0, 176, 80)">afecções eleme
 
 - Em português
 ```
-"!res.*-li.*af" "Corrompido"
+"!res.*-li.*af"
 ```
 
 - Em Inglês
