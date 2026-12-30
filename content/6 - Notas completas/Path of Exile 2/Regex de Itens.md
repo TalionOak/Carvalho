@@ -137,11 +137,6 @@ Precisa ter os 2 modificador junto para valer algo, <span style="color:rgb(255, 
 
 # ![[Anexos/Path of Exile 2/Itens/Tábua de Fenda.png|40]] Tábuas da Fenda
 
-- Sangue e Dádivas encontrados
-```
-"sangue" "dadi.* enc"
-```
-
 - Sangue e Dádivas encontrados - Mágico para jogar Orbe Régio
 ```
 "sangue" "e: m"
@@ -149,12 +144,21 @@ Precisa ter os 2 modificador junto para valer algo, <span style="color:rgb(255, 
 ```
 "dadi.* enc" "e: m"
 ```
-Precisa ter os 2 modificador junto para valer algo, <span style="color:rgb(255, 0, 0)">não use Orbe da Alquimia nesses!</span>
-Verifique se os valores estão altos
+Precisa ter os 2 modificador junto para valer algo, <span style="color:rgb(255, 0, 0)">não use Orbe da Alquimia nesses!</span> Verifique se os valores estão altos também.
+
+- Sangue e Dádivas encontrados
+```
+"sangue" "dadi.* enc"
+```
 
 - Sangue e Dádivas de nível maior - Valores altos são caros..
 ```
 "sangue" "dadi.* sup"
+```
+
+- Dádivas Encontradas e Dádivas de nível maior
+```
+"dadi.* enc" "dadi.* sup"
 ```
 
 - Fendas instáveis geram monstros raros adicional.
@@ -166,7 +170,7 @@ Verifique se os valores estão altos
 
 - Sangue de Colmeia
 ```
-"sangue.* [4-6]\d%"
+"sangue.* [5-6]\d%"
 ```
 
 - Dadivas encontradas

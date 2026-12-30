@@ -15,6 +15,20 @@ Tags: [[Path of Exile 2]], [[Path of Exile 2 Builds]], [[Feiticeira]], [[Tempest
 
 - Versão PoBIn - https://pobb.in/sNVheEOeuZuC
 - Versão SolveDexile - https://app.solvedexile.com/b/thwksv7 - (Geralmente mais atualizado)
+
+# Use ela no Console! Só seguir abaixo!
+- [Level 1-15](https://pathofexile2.com/br/build/zX1vEIz)
+- [Level 16-32](https://pathofexile2.com/br/build/goYBzFE)
+- [Level 33-45](https://pathofexile2.com/br/build/xzkNyh6)
+- [Level 46-53](https://pathofexile2.com/br/build/mgJQ1sD)
+- [Level 54-60](https://pathofexile2.com/br/build/9NKgjiO)
+- [Level 61-65](https://pathofexile2.com/br/build/NPxO0uV)
+- [Level 66-78](https://pathofexile2.com/br/build/eNjQKfy)
+- [Level 79-89](https://pathofexile2.com/br/build/OeoOeTE)
+- [Level 90-100](https://pathofexile2.com/br/build/aql0ZFm)
+- [Level 100 - Energy Shield](https://pathofexile2.com/br/build/W2x6oiE)
+# Filtro de Itens
+Veja todos eles aqui: https://br.pathofexile.com/account/view-profile/TalionOak-5124/item-filters
 # Requisitos Obrigatórios! 
 Deixar o conjunto de armas arrumado conforme abaixo:
 <span style="color:rgb(0, 176, 80)">2º Conjunto de armas</span>.
@@ -48,7 +62,7 @@ Você só deve ter ![[Cargas de Poder.png|20]]<span style="color:rgb(0, 176, 240
 1. ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/br/Frost_Bomb) - Somente se faltar infusão.. pode acontecer até ficar mais forte;
 2. ![[Tormenta de Mana.png|20]][<span style="color:rgb(255, 192, 0)">Tormenta de Mana </span>](https://poe2db.tw/br/Mana_Tempest);
 3. ![[Centelha.png|20]][<span style="color:rgb(255, 192, 0)">Centelha</span>](https://poe2db.tw/br/Spark);
-- Se você tiver bastante infusões no momento, pode já resetar o ![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/br/Adonias_Ego)
+- Se você tiver bastante infusões no momento, pode já resetar o ![[Pináculo do Poder.png|20]][<span style="color:rgb(255, 192, 0)">Pináculo do Poder</span>](https://poe2db.tw/br/Adonias_Ego), começando do passo 3 na rotação do combo usando as infusões geradas pelo mapa.
 ## No chefe
 1. ![[Bomba Congelante.png|20]][<span style="color:rgb(255, 192, 0)">Bomba Congelante</span>](https://poe2db.tw/br/Frost_Bomb) x1;
 2. Boss pode ser acertado;
